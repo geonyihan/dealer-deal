@@ -1,7 +1,7 @@
 {
- "updated": "2026-11-28T07:00:00+09:00",
- "updated_label": "2026-11-28",
- "note": "청년·직장인·주거·교통·세금 지원금과 AI 무료 크레딧·무료 이용권을 함께 모았습니다. 모든 항목은 공식 페이지에서 조건을 확인했고 개인정보는 넣지 않았습니다. 마감이 지난 항목은 없었고, Inception Mercury 2 새 API 키 1억 토큰 무료와 KRAFTON Raon-1 mini API 한시적 무료 2건을 새로 추가했습니다.",
+ "updated": "2026-11-29T07:00:00+09:00",
+ "updated_label": "2026-11-29",
+ "note": "청년·직장인·주거·교통·세금 지원금과 AI 무료 크레딧·무료 이용권을 함께 모았습니다. 모든 항목은 공식 페이지에서 조건을 확인했고 개인정보는 넣지 않았습니다. 마감이 지난 항목은 없었고, EBS AI이솦(생성형 AI 5종 무료·하루 4만 토큰, 11/26 정식 오픈)을 새로 추가했습니다.",
  "benefits": [
   {
    "id": "junie-lite-free",
@@ -538,6 +538,23 @@
    "url": "https://raon.krafton.ai/ko",
    "image": "./images/benefit-raon-mini-api.png",
    "verified_at": "2026-11-28"
+  },
+  {
+   "id": "ebs-aisoop-ai",
+   "brand": "EBS",
+   "channel": "웹 (ebsai.co.kr)",
+   "title": "무료 생성형 AI 5종 · 하루 4만 토큰",
+   "benefit_category": "ai",
+   "deadline": "상시",
+   "start": "2026-11-26",
+   "credit": true,
+   "summary": "EBS가 과기정통부 예산으로 연 전 국민 AI 학습 플랫폼. 챗GPT·제미나이·클로드·엑사원·솔라 5종을 한 화면에서 무료로 써 보고, AI·SW 강좌 400편과 역량 진단도 무료예요. 5개 모델 합쳐 하루 4만 토큰까지.",
+   "conditions": "서비스 AI이솦(EBS 전 국민 AI학습 플랫폼) / 주소 www.ebsai.co.kr / 제공 EBS(과학기술통신부 예산 지원), 2026.11.26 정식 오픈 / 무료 범위 생성형 AI 5종(ChatGPT·Gemini·Claude·EXAONE·Solar) 실습, 강좌 400편, AI역량 진단·CT 테스트, 챗봇쌤 / 한도 5개 모델과 강의 실습 사용량 합산 1인 하루 40,000토큰, 매일 초기화 / 파일 첨부 이미지·PDF 3개까지 각 10MB(솔라 제외), 이미지 생성은 제미나이만 / 가입 EBS 통합회원과 최초 1회 본인 인증(만 14세 미만은 법정대리인 동의) / 대화 보관 90일 / 이름·연락처 등 개인정보는 넣지 말 것",
+   "restriction": "누구나 (EBS 통합회원·본인 인증)",
+   "restriction_type": null,
+   "url": "https://www.ebsai.co.kr",
+   "image": "./images/benefit-ebs-aisoop.png",
+   "verified_at": "2026-11-29"
   }
  ]
 }
