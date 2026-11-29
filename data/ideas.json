@@ -1,8 +1,26 @@
 {
- "updated": "2026-11-29T07:00:00+09:00",
- "updated_label": "2026-11-29",
- "note": "AI 여부와 무관하게 기획·정책제안·네이밍·슬로건·창업 아이디어 공모전을 모았습니다. 개발·코딩·해커톤은 뺐고, 모든 항목은 주최 공식 공고를 열어 마감·상금·참여 대상을 확인했습니다. 이번 회차에 마감이 지난 항목은 없었고, 울산항 해상 벙커링 솔루션 아이디어 공모전(총 1,000만원)을 추가했습니다.",
+ "updated": "2026-11-30T07:00:00+09:00",
+ "updated_label": "2026-11-30",
+ "note": "AI 여부와 무관하게 기획·정책제안·네이밍·슬로건·창업 아이디어 공모전을 모았습니다. 개발·코딩·해커톤은 뺐고, 모든 항목은 주최 공식 공고를 열어 마감·상금·참여 대상을 확인했습니다. 11/29 마감 1건(은평 고객 혁신 아이디어)을 정리하고 한전KPS AI 전력설비 정비·안전지원 아이디어 공모전(총 300만원·8명)을 추가했습니다.",
  "ideas": [
+  {
+   "id": "kepco-kps-ai-service",
+   "brand": "한전KPS",
+   "channel": "공단 공지·네이버폼",
+   "title": "총 300만원 · AI 정비·안전 서비스 아이디어",
+   "event_name": "AI 활용 전력설비 정비 및 안전지원 서비스 아이디어 공모전",
+   "prize_note": "최우수 100만원 1명 · 우수 50만원 2명 · 장려 20만원 5명 (총 8명·300만원)",
+   "category": "plan",
+   "deadline": "2026-12-06",
+   "start": "2026-11-23",
+   "summary": "전력설비 정비와 작업자 안전에 AI를 붙이는 아이디어를 모아요. 전기를 몰라도 일상에서 본 불편을 AI로 어떻게 풀지 적으면 되고, 8명에게 총 300만원을 줘요.",
+   "conditions": "공모명 AI 활용 전력설비 정비 및 안전지원 서비스 아이디어 공모전 / 주최 한전KPS / 접수 2026.11.23~12.6 / 자격 대국민 개인 또는 팀(중소기업·협력사·한전KPS 임직원 포함, 임직원은 내부규정) / 주제 정비지원 AI(전력설비 진단·정비, 고장 예측, 정비데이터 활용) 또는 안전지원 AI(작업자 안전모니터링, 사고 예방, 작업자 보호) / 제출 네이버폼 접수 / 시상 최우수 100만원 1명·우수 50만원 2명·장려 20만원 5명 / 발표 12월 중 개별 공지",
+   "restriction": "대국민 누구나 (개인 또는 팀)",
+   "restriction_type": null,
+   "url": "https://form.naver.com/response/C0grjmTXx4W",
+   "image": "./images/idea-kepco-kps-ai-service.jpg",
+   "verified_at": "2026-11-30"
+  },
   {
    "id": "foodpolis-english-name",
    "brand": "한국식품산업클러스터진흥원",
@@ -163,24 +181,6 @@
    "restriction_type": "target",
    "url": "https://www.eeas.europa.eu/delegations/south-korea/gongmo-2026-syuman-chaellinji-eu-han-pateuneosib-ganghwaleul-wihan-jeongchaeg-aidieo-gongmojeon_ko",
    "image": "./images/idea-schuman-challenge.jpg",
-   "verified_at": "2026-11-25"
-  },
-  {
-   "id": "efmc-customer-idea",
-   "brand": "은평구시설관리공단",
-   "channel": "공단 공지·네이버폼",
-   "title": "70만원 · 은평 고객 혁신 아이디어",
-   "event_name": "2026 고객 혁신 아이디어 공모전",
-   "prize_note": "총 70만원 지역상품권 (최우수 30만 · 우수 20만 · 장려 2명 각 10만)",
-   "category": "plan",
-   "deadline": "2026-11-29",
-   "start": "2026-11-18",
-   "summary": "공공시설 이용 편의·안전·지역 사회서비스·이용 절차 개선 아이디어를 네이버폼으로 내는 공모. 은평구민과 공단 시설 이용 고객이면 11/29 23:30까지 참여할 수 있습니다.",
-   "conditions": "공모전명: 2026 고객 혁신 아이디어 공모전 / 주최 은평구시설관리공단 / 접수 2026.11.18 ~ 11.29 23:30, 네이버폼(naver.me/GIIEtjWl) 접수 / 참가 은평구민 및 공단 시설 이용 고객 / 주제 ①디지털 기반 공공시설 이용 편의 ②안심할 수 있는 안전한 공공시설 ③공공자원 활용 지역 맞춤형 사회서비스 ④이용 절차·서비스 개선 — 택1 / 제안배경·제안내용·기대효과 직접 기술 / 심사 11.30~12.11, 결과 12월 셋째 주 / 문의 02-350-5126",
-   "restriction": "은평구민·공단 시설 이용 고객",
-   "restriction_type": "region",
-   "url": "https://www.efmc.or.kr/fmcs/58?action=read&action-value=22ae8019c25805380401954af57fff4b",
-   "image": "./images/idea-efmc-customer-idea.jpg",
    "verified_at": "2026-11-25"
   },
   {

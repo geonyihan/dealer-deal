@@ -1,8 +1,25 @@
 {
- "updated": "2026-11-29T07:00:00+09:00",
- "updated_label": "2026-11-29",
- "note": "청년·직장인·주거·교통·세금 지원금과 AI 무료 크레딧·무료 이용권을 함께 모았습니다. 모든 항목은 공식 페이지에서 조건을 확인했고 개인정보는 넣지 않았습니다. 마감이 지난 항목은 없었고, EBS AI이솦(생성형 AI 5종 무료·하루 4만 토큰, 11/26 정식 오픈)을 새로 추가했습니다.",
+ "updated": "2026-11-30T07:00:00+09:00",
+ "updated_label": "2026-11-30",
+ "note": "청년·직장인·주거·교통·세금 지원금과 AI 무료 크레딧·무료 이용권을 함께 모았습니다. 모든 항목은 공식 페이지에서 조건을 확인했고 개인정보는 넣지 않았습니다. 마감이 지난 항목은 없었고, Google Vids의 Veo 3.1 동영상 클립 매월 10회 무료 생성을 새로 추가했습니다.",
  "benefits": [
+  {
+   "id": "google-vids-veo",
+   "brand": "Google",
+   "channel": "웹 (Google Vids)",
+   "title": "매월 10회 무료 영상 생성 · Google Vids",
+   "benefit_category": "ai",
+   "deadline": "상시",
+   "start": "2026-04-02",
+   "credit": true,
+   "summary": "개인 Google 계정만 있으면 Veo 3.1로 영상 클립을 매월 10개까지 무료로 만들 수 있어요. 프롬프트나 사진 한 장으로 짧은 홍보 영상·SNS 클립을 뽑아 볼 수 있고, 카드 등록도 필요 없어요.",
+   "conditions": "서비스 Google Vids(AI 동영상 제작·편집) / 제공 Google / 무료 범위 개인 Google 계정당 매월 Veo 3.1 동영상 클립 10회 생성, 카드 등록 없음 / 2026.4.2부터 모든 개인 계정에 개방 / AI 아바타 월 6회, 내레이션·이미지 생성은 크레딧 차감, 계정·모델에 따라 한도 변동 가능 / AI 기능 상당수는 영어 우선 지원 / vids.google.com에서 Google 계정 로그인 후 새 동영상에서 클립 생성",
+   "restriction": "누구나 (개인 Google 계정)",
+   "restriction_type": null,
+   "url": "https://blog.google/products-and-platforms/products/workspace/google-vids-updates-lyria-veo/",
+   "image": "./images/benefit-google-vids-veo.jpg",
+   "verified_at": "2026-11-30"
+  },
   {
    "id": "junie-lite-free",
    "brand": "JetBrains",
