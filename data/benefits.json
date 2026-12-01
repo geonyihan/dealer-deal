@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-01T07:00:00+09:00",
- "updated_label": "2026-12-01",
- "note": "청년·직장인·주거·교통·세금 지원금과 AI 무료 크레딧·무료 이용권을 함께 모았습니다. 모든 항목은 공식 페이지에서 조건을 확인했고 개인정보는 넣지 않았습니다. 마감이 지난 항목은 없었고, Google Flow(구독 없이 하루 50크레딧 영상 생성)와 PixVerse(가입 60+매일 30크레딧)를 새로 추가했습니다.",
+ "updated": "2026-12-02T07:00:00+09:00",
+ "updated_label": "2026-12-02",
+ "note": "청년·직장인·주거·교통·세금 지원금과 AI 무료 크레딧·무료 이용권을 함께 모았습니다. 모든 항목은 공식 페이지에서 조건을 확인했고 개인정보는 넣지 않았습니다. 마감이 지난 항목은 없었고, 드롭샷 AI(가입 300 크레딧)·Lindy(가입 $50 크레딧 7일)·알리바바 클라우드 Model Studio(모델당 약 100만 토큰 90일)를 새로 추가했습니다.",
  "benefits": [
   {
    "id": "google-flow-free",
@@ -606,6 +606,57 @@
    "url": "https://www.ebsai.co.kr",
    "image": "./images/benefit-ebs-aisoop.png",
    "verified_at": "2026-11-29"
+  },
+  {
+   "id": "dropshot-300-credits",
+   "brand": "드롭샷 AI",
+   "channel": "웹 (dropshot.io)",
+   "title": "가입만 하면 300 크레딧 · 드롭샷 AI",
+   "benefit_category": "ai",
+   "deadline": "상시",
+   "start": "2026-12-02",
+   "credit": true,
+   "summary": "가입만 하면 이미지·영상 생성에 쓸 수 있는 300 크레딧을 주는 AI 스튜디오예요. 카드 등록 없이 시작할 수 있고, 크레딧 1개가 약 $0.002라 여러 모델을 가볍게 비교해 보기 좋아요.",
+   "conditions": "서비스 드롭샷 AI(Dropshot AI Studio) / 제공 드롭샷 / 혜택 처음 가입 시 300 크레딧 무료(카드 등록 불필요), 1크레딧 $0.002 / 사용 씨댄스·나노 바나나·플럭스 등 이미지·영상 모델, 상업적 이용 가능 / 주의 무료 크레딧은 최초 가입 1회, 소진 후에는 충전이나 구독 필요 / aistudio.dropshot.io에서 구글·카카오·이메일로 가입",
+   "restriction": "누구나 (신규 가입)",
+   "restriction_type": null,
+   "url": "https://aistudio.dropshot.io/ko/pricing",
+   "image": "./images/benefit-dropshot-300.png",
+   "verified_at": "2026-12-02"
+  },
+  {
+   "id": "lindy-50-credit",
+   "brand": "Lindy",
+   "channel": "웹 (lindy.ai)",
+   "title": "$50 크레딧 7일 체험 · Lindy AI 비서",
+   "benefit_category": "ai",
+   "deadline": "상시",
+   "start": "2026-12-02",
+   "credit": true,
+   "summary": "슬랙·메일·회의를 맡기는 AI 비서 Lindy를 7일 동안 $50 크레딧으로 써 볼 수 있어요. 카드 등록 없이 무료 플랜으로 시작하고, 무료 크레딧은 가입 후 7일간 유효해요.",
+   "conditions": "서비스 Lindy(슬랙·이메일·회의·예약을 처리하는 AI 비서) / 제공 Lindy / 혜택 무료 플랜 가입 시 $50 상당 크레딧, 7일간 사용 / 조건 카드 등록 없이 시작, 7일이 지나거나 크레딧을 다 쓰면 유료 플랜 / 참고 팀 플랜은 3,000크레딧 $29.99부터, 추가 충전 1,000크레딧당 $10",
+   "restriction": "누구나 (신규 가입)",
+   "restriction_type": null,
+   "url": "https://www.lindy.ai/pricing",
+   "image": "./images/benefit-lindy-50.jpg",
+   "verified_at": "2026-12-02"
+  },
+  {
+   "id": "alibaba-model-studio-free",
+   "brand": "알리바바 클라우드",
+   "channel": "웹 (Model Studio)",
+   "title": "모델당 약 100만 토큰 · Qwen API 무료",
+   "benefit_category": "ai",
+   "deadline": "상시",
+   "start": "2026-12-02",
+   "credit": true,
+   "summary": "알리바바 클라우드 Model Studio를 처음 열면 Qwen 등 모델마다 약 100만 토큰을 무료로 줘요. 활성화한 날부터 90일 안에 쓰면 되고, 무료 한도는 싱가포르 리전에서만 적용돼요.",
+   "conditions": "서비스 Alibaba Cloud Model Studio(Qwen 계열 API) / 제공 알리바바 클라우드 / 혜택 신규 사용자 모델당 약 100만 토큰 무료, 활성화일부터 90일 / 조건 싱가포르 리전만, 계정 정보 입력 필요, 카드 등록 없이 시작 가능 / 주의 한도 소진 시 종량 과금, 콘솔에서 'Free Quota Only'를 켜면 자동 정지 / 계정과 RAM 사용자가 한도를 공유",
+   "restriction": "신규 알리바바 클라우드 계정 (싱가포르 리전)",
+   "restriction_type": null,
+   "url": "https://www.alibabacloud.com/help/en/model-studio/new-free-quota",
+   "image": "./images/benefit-alibaba-model-studio.png",
+   "verified_at": "2026-12-02"
   }
  ]
 }
