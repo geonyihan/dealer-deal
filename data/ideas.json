@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-02T07:00:00+09:00",
- "updated_label": "2026-12-02",
- "note": "AI 여부와 무관하게 기획·정책제안·네이밍·슬로건·창업 아이디어 공모전을 모았습니다. 개발·코딩·해커톤은 뺐고, 모든 항목은 주최 공식 공고를 열어 마감·상금·참여 대상을 확인했습니다. 마감 지난 항목은 없었고, 호남권 반도체 첨단국가산업단지 브랜드 명칭 공모전(대상 100만원)·제1회 기프트하다 슬로건 공모전(대상 5만원)을 추가했습니다.",
+ "updated": "2026-12-03T07:00:00+09:00",
+ "updated_label": "2026-12-03",
+ "note": "AI 여부와 무관하게 기획·정책제안·네이밍·슬로건·창업 아이디어 공모전을 모았습니다. 개발·코딩·해커톤은 뺐고, 모든 항목은 주최 공식 공고를 열어 마감·상금·참여 대상을 확인했습니다. 12/2 마감한 서해구설공단 새 이름 공모를 정리하고, 인사혁신처 국민추천제 홍보 문구 공모(12/31)·한-스리랑카 수교 50주년 로고 공모전(12/20)·한국관광학회 공유숙박 지역관광 아이디어 공모전(12/18)을 새로 넣었습니다.",
  "ideas": [
   {
    "id": "fipa-3s-idea",
@@ -256,24 +256,6 @@
    "verified_at": "2026-11-25"
   },
   {
-   "id": "issi-customer-contest",
-   "brand": "인천광역시 서해구시설공단",
-   "channel": "공단 공지·이메일",
-   "title": "200만원 · 서해구설공단 새 이름",
-   "event_name": "제19회 고객 공모전 「새 이름, 새 약속」",
-   "prize_note": "온누리상품권 총 200만원·16명 (혁신 아이디어 대상 30만 · 최우수 20만 · 우수 2명 각 15만, N행시·사진수기 부문 별도)",
-   "category": "naming",
-   "deadline": "2026-12-02",
-   "start": "2026-11-12",
-   "summary": "기관 새 이름과 새 비전에 맞춰 N행시, 사진 수기, 혁신 아이디어를 받는 고객 공모전. 12/2까지 신청서를 작성해 이메일로 내고, 세 부문에 중복 참여할 수 있습니다.",
-   "conditions": "공모전명: 제19회 고객 공모전 「새 이름, 새 약속」 / 주최 인천광역시 서해구시설공단 / 접수 2026.11.12 ~ 12.2, 신청서 작성 후 issi1120@naver.com 이메일 접수 / 참가 공단 고객 누구나, 세 부문 중복 참여 가능, 출품 수 제한 없음 / 부문 ①사진 수기(비전을 담은 한 컷) ②혁신 아이디어(미래·사업·고객·조직 중 택1, A4 2쪽) ③N행시(제시어 택1, 행당 40자 이내) / 심사 비전 연관성·창의성·표현력·설득력·실현 가능성 / 발표 2026.12.11 / 참가자 전원 주민참여 협업 포인트 2,000점 / 문의 032-253-1632",
-   "restriction": "공단 고객 누구나",
-   "restriction_type": "target",
-   "url": "https://www.issi.or.kr/sub/common_board.asp?mNo=MA010000000&num=35092&path_url=%2Fsub%2Fcommon_board.asp&ptype=view",
-   "image": "./images/idea-issi-customer-contest.jpg",
-   "verified_at": "2026-11-25"
-  },
-  {
    "id": "mohw-policy-brand",
    "brand": "보건복지부",
    "channel": "포스터 QR·네이버폼",
@@ -434,6 +416,60 @@
    "url": "https://gifthada.kr/",
    "image": "./images/idea-gifthada-slogan.png",
    "verified_at": "2026-12-02"
+  },
+  {
+   "id": "mpm-national-recommend-slogan",
+   "brand": "인사혁신처",
+   "channel": "네이버폼 접수",
+   "title": "커피 1만원 (165명) · 국민추천제 첫 문장",
+   "event_name": "우리가 쓰는 국민추천제 첫 문장! - 국민추천제 홍보 문구 공모",
+   "prize_note": "최우수 2점 각 10만원 상당, 우수 3점 각 5만원 상당 · 참여자 165명 1만원 상당 커피 쿠폰 추첨",
+   "category": "naming",
+   "deadline": "2026-12-31",
+   "start": "2026-11-30",
+   "summary": "새로 단장한 국민추천제 누리집 첫 화면에 들어갈 문장을 국민이 직접 만드는 공모예요. 20자 안팎 대표 문구와 제안 사유만 쓰면 되고, 참여자 165명에게 커피 쿠폰을 추첨으로 줘요.",
+   "conditions": "공모명 우리가 쓰는 국민추천제 첫 문장 / 주최 인사혁신처 인재정보담당관실 / 기간 2026.11.30~12.31 / 자격 국민 누구나 / 제출 대표 문구(20자 내외), 부가 문구(50자 내외), 제안 사유(300자 이내) / 접수 네이버폼(naver.me/GprML2S8) / 시상 최우수 2점 각 10만원, 우수 3점 각 5만원 상당, 참여자 165명 1만원 커피 쿠폰 추첨 / 발표 2027.1월 중",
+   "restriction": "국민 누구나",
+   "restriction_type": null,
+   "url": "https://www.mpm.go.kr/mpm/comm/newsInnoNotice/?boardId=bbs_0000000000000020&category=&cntId=1931&mode=view&pageIdx=1",
+   "image": "./images/idea-mpm-national-recommend.jpg",
+   "verified_at": "2026-12-03"
+  },
+  {
+   "id": "korea-srilanka-logo-2026",
+   "brand": "주스리랑카 대한민국 대사관",
+   "channel": "대사관 누리집 접수",
+   "title": "미화 500달러 · 수교 50주년 로고",
+   "event_name": "한–스리랑카 수교 50주년 기념 로고 공모전",
+   "prize_note": "1등 1명 미화 500달러 상당 · 2등 2명 각 미화 250달러 상당 (상품권 등 상응 형태 지급)",
+   "category": "brand",
+   "deadline": "2026-12-20",
+   "start": "2026-12-01",
+   "summary": "2027년 한-스리랑카 수교 50주년을 앞두고 두 나라의 우정과 교류를 담은 로고를 공모해요. 양국 국민 누구나 낼 수 있고, 1등에게는 미화 500달러 상당 상품을 줘요.",
+   "conditions": "공모명 한–스리랑카 수교 50주년 기념 로고 공모전 / 주최 주스리랑카 대한민국 대사관·주한스리랑카대사관 / 접수 2026.12.1~12.20 / 자격 한국·스리랑카 양국 국민 / 주제 두 나라가 함께한 50년의 우정과 앞으로의 교류 / 제출 대사관 누리집 공지의 참가신청서·이용동의서와 함께 로고 작품 제출 / 시상 1등 1명 미화 500달러 상당, 2등 2명 각 미화 250달러 상당 / 문의 korembsl@mofa.go.kr",
+   "restriction": "한국·스리랑카 양국 국민",
+   "restriction_type": "nationality",
+   "url": "https://overseas.mofa.go.kr/lk-ko/brd/m_2380/view.do?page=1&seq=1347296",
+   "image": "./images/idea-korea-srilanka-logo.jpg",
+   "verified_at": "2026-12-03"
+  },
+  {
+   "id": "tosok-sharing-accommodation-idea",
+   "brand": "한국관광학회",
+   "channel": "이메일 접수",
+   "title": "총 440만원 · 공유숙박 지역관광 아이디어",
+   "event_name": "제3회 공유숙박을 활용한 지역관광 활성화 방안 공모전",
+   "prize_note": "대상 1팀 150만원 · 금상 1팀 100만원 · 은상 2팀 각 50만원 · 장려상 3팀 각 30만원",
+   "category": "plan",
+   "deadline": "2026-12-18",
+   "start": "2026-11-19",
+   "summary": "공유숙박을 지역 상점·문화관광 자원·주민 체험과 엮어 관광객 체류를 늘리는 아이디어를 모아요. A4 5쪽 제안서 한 편이면 되고, 대상 150만원까지 총 440만원을 줘요.",
+   "conditions": "공모명 제3회 공유숙박을 활용한 지역관광 활성화 방안 공모전 / 주최 (사)한국관광학회 / 기간 2026.11.19~12.18 / 자격 전국 대학생·대학원생(개인 또는 팀) / 제출 참가신청서·제안서 각 1부, A4 5쪽 이내, HWP/HWPX / 접수 tosok2026@gmail.com / 시상 대상 150만·금상 100만·은상 2팀 각 50만·장려 3팀 각 30만 / 발표 2026.12.23, 본선 PPT 발표 12.28",
+   "restriction": "전국 대학생·대학원생",
+   "restriction_type": "target",
+   "url": "https://www.tosok.org/index.php?bo_idx=4&hCode=BOARD&idx=7334&page=view",
+   "image": "./images/idea-tosok-sharing-accommodation.jpg",
+   "verified_at": "2026-12-03"
   }
  ]
 }

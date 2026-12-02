@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-02T07:00:00+09:00",
- "updated_label": "2026-12-02",
- "note": "청년·직장인·주거·교통·세금 지원금과 AI 무료 크레딧·무료 이용권을 함께 모았습니다. 모든 항목은 공식 페이지에서 조건을 확인했고 개인정보는 넣지 않았습니다. 마감이 지난 항목은 없었고, 드롭샷 AI(가입 300 크레딧)·Lindy(가입 $50 크레딧 7일)·알리바바 클라우드 Model Studio(모델당 약 100만 토큰 90일)를 새로 추가했습니다.",
+ "updated": "2026-12-03T07:00:00+09:00",
+ "updated_label": "2026-12-03",
+ "note": "청년·직장인·주거·교통·세금 지원금과 AI 무료 크레딧·무료 이용권을 함께 모았습니다. 모든 항목은 공식 페이지에서 조건을 확인했고 개인정보는 넣지 않았습니다. 마감이 지난 항목은 없었고, AI21 Studio(가입 $10 크레딧 7일)·Tavily 검색 API(월 1,000 크레딧)·Speechmatics 음성인식 API($100 크레딧)를 새로 추가했습니다.",
  "benefits": [
   {
    "id": "google-flow-free",
@@ -657,6 +657,57 @@
    "url": "https://www.alibabacloud.com/help/en/model-studio/new-free-quota",
    "image": "./images/benefit-alibaba-model-studio.png",
    "verified_at": "2026-12-02"
+  },
+  {
+   "id": "benefit-ai21-trial",
+   "brand": "AI21 Labs",
+   "channel": "웹 (AI21 Studio)",
+   "title": "$10 크레딧 7일 · AI21",
+   "benefit_category": "ai",
+   "deadline": "상시",
+   "start": "2026-12-03",
+   "credit": true,
+   "summary": "AI21 Studio에 가입하면 카드 등록 없이 7일 동안 쓸 수 있는 10달러 크레딧을 줘요. Jamba Mini·Jamba Large 같은 파운데이션 모델을 API와 SDK로 바로 시험해 볼 수 있어요.",
+   "conditions": "서비스 AI21 Studio(파운데이션 모델 API·SDK) / 제공 AI21 Labs / 무료 범위 가입 시 $10 크레딧, 7일간 사용 / 조건 신용카드 등록 불필요, 이후 사용량 기반 종량제 / 모델 단가 Jamba Mini 100만 입력 토큰당 $0.2·출력 $0.4, Jamba Large 입력 $2·출력 $8",
+   "restriction": "누구나 (카드 등록 불필요)",
+   "restriction_type": null,
+   "url": "https://www.ai21.com/pricing",
+   "image": "./images/benefit-ai21.jpg",
+   "verified_at": "2026-12-03"
+  },
+  {
+   "id": "benefit-tavily-free",
+   "brand": "Tavily",
+   "channel": "웹 (Tavily API)",
+   "title": "월 1,000 API 크레딧 · Tavily 검색 API",
+   "benefit_category": "ai",
+   "deadline": "상시",
+   "start": "2026-12-03",
+   "credit": true,
+   "summary": "AI 에이전트에 실시간 웹 검색을 붙이는 Tavily가 무료 Researcher 플랜으로 매달 1,000 API 크레딧을 줘요. 카드 등록 없이 가입하고 대시보드에서 API 키를 받으면 바로 쓸 수 있어요.",
+   "conditions": "서비스 Tavily 검색·추출 API / 제공 Tavily / 무료 범위 Researcher 플랜 월 1,000 API 크레딧, 카드 등록 불필요 / 조건 월 단위 갱신, 이메일 지원 / 스타트업 프로그램은 API 크레딧 10만 개 별도, 학생은 무료 제공",
+   "restriction": "누구나 (카드 등록 불필요)",
+   "restriction_type": null,
+   "url": "https://www.tavily.com/pricing",
+   "image": "./images/benefit-tavily.jpg",
+   "verified_at": "2026-12-03"
+  },
+  {
+   "id": "benefit-speechmatics-credits",
+   "brand": "Speechmatics",
+   "channel": "웹 (Speechmatics API)",
+   "title": "$100 크레딧 · 음성인식 API",
+   "benefit_category": "ai",
+   "deadline": "상시",
+   "start": "2026-12-03",
+   "credit": true,
+   "summary": "음성을 글로 바꾸는 Speechmatics가 가입만 하면 100달러어치 크레딧을 줘요. 카드 등록 없이 55개 이상 언어를 받아쓰는 모델을 시험해 볼 수 있고, 사전녹음은 시간당 0.24달러부터예요.",
+   "conditions": "서비스 Speech-to-text API(사전녹음·실시간) / 제공 Speechmatics / 무료 범위 가입 시 $100 크레딧, 카드 등록 불필요 / 단가 사전녹음 Melia 1 시간당 $0.24·Standard $0.45, 실시간 Melia 1 $0.4 / 다국어 55개 이상, 문장 중간 언어 전환 지원",
+   "restriction": "누구나 (카드 등록 불필요)",
+   "restriction_type": null,
+   "url": "https://www.speechmatics.com/pricing",
+   "image": "./images/benefit-speechmatics.jpg",
+   "verified_at": "2026-12-03"
   }
  ]
 }
