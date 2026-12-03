@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-03T07:00:00+09:00",
- "updated_label": "2026-12-03",
- "note": "청년·직장인·주거·교통·세금 지원금과 AI 무료 크레딧·무료 이용권을 함께 모았습니다. 모든 항목은 공식 페이지에서 조건을 확인했고 개인정보는 넣지 않았습니다. 마감이 지난 항목은 없었고, AI21 Studio(가입 $10 크레딧 7일)·Tavily 검색 API(월 1,000 크레딧)·Speechmatics 음성인식 API($100 크레딧)를 새로 추가했습니다.",
+ "updated": "2026-12-04T07:00:00+09:00",
+ "updated_label": "2026-12-04",
+ "note": "청년·직장인·주거·교통·세금 지원금과 AI 무료 크레딧·무료 이용권을 함께 모았습니다. 모든 항목은 공식 페이지에서 조건을 확인했고 개인정보는 넣지 않았습니다. 마감이 지난 항목은 없었고, Keenable 웹 검색 API(월 10만 건 무료·카드 불필요)와 Runcrate 코딩 모델 5종 주간 무료(GitHub 계정)를 새로 추가했습니다.",
  "benefits": [
   {
    "id": "google-flow-free",
@@ -708,6 +708,40 @@
    "url": "https://www.speechmatics.com/pricing",
    "image": "./images/benefit-speechmatics.jpg",
    "verified_at": "2026-12-03"
+  },
+  {
+   "id": "benefit-keenable-free",
+   "brand": "Keenable",
+   "channel": "웹 (Keenable API)",
+   "title": "월 10만 건 무료 · 웹 검색 API",
+   "benefit_category": "ai",
+   "deadline": "상시",
+   "start": "2026-12-04",
+   "credit": true,
+   "summary": "AI 에이전트에 웹 검색과 페이지 수집을 붙이는 Keenable이 매달 10만 건을 무료로 줘요. 카드 등록 없이 콘솔에서 API 키만 만들면 되고, 키 없이도 IP당 시간당 1,000건까지 시험 호출할 수 있어요.",
+   "conditions": "서비스 Keenable Search·Fetch API, MCP 서버(api.keenable.ai/mcp) / 제공 Keenable / 무료 범위 조직당 월 100,000건, 조직 생성일 기준 매월 리셋 / 조건 카드 등록 불필요, 초과분은 1,000건당 $4(자동 충전은 기본 꺼짐) / 검색·수집 각 1회당 1크레딧, 기본 10 RPS / 키 없이 공용 풀 IP당 시간 1,000건 / SDK·MCP·CLI·REST 지원",
+   "restriction": "누구나 (카드 등록 불필요)",
+   "restriction_type": null,
+   "url": "https://keenable.ai/pricing",
+   "image": "./images/benefit-keenable.jpg",
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "benefit-runcrate-free",
+   "brand": "Runcrate",
+   "channel": "웹 (Runcrate API)",
+   "title": "코딩 모델 5종 주간 무료 · Runcrate",
+   "benefit_category": "ai",
+   "deadline": "상시",
+   "start": "2026-12-04",
+   "credit": true,
+   "summary": "Claude Code·Codex·Cline 같은 코딩 에이전트를 돌릴 수 있게 DeepSeek V4.1 Flash, GLM 5.3, gpt-oss 120B, Qwen3.8 Flash 등 5개 모델을 GitHub 계정만으로 매주 무료로 쓸 수 있어요. 카드 등록이 필요 없어요.",
+   "conditions": "서비스 Runcrate 추론 API(OpenAI 호환, api.runcrate.ai/v1) / 제공 Runcrate / 무료 모델 DeepSeek V4.1 Flash, GLM 5.3, GLM 5.3 Flash, gpt-oss 120B, Qwen3.8 Flash / 무료 범위 워크스페이스당 주간 한도, 매주 월요일 00:00 UTC 리셋 / 조건 생성 30일 이상 된 GitHub 계정으로 로그인(카드 불필요), Google 가입자는 카드 검증 필요 / 한도 소진 시 리셋까지 요청 중단, 크레딧 충전 시 Extra usage를 켜야 자동 과금 없이 이어짐 / Anthropic Messages·Chat Completions·Responses 지원",
+   "restriction": "누구나 (GitHub 계정 30일 이상)",
+   "restriction_type": null,
+   "url": "https://www.runcrate.ai/inference/free",
+   "image": "./images/benefit-runcrate.jpg",
+   "verified_at": "2026-12-04"
   }
  ]
 }
