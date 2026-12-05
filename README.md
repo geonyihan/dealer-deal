@@ -3,10 +3,10 @@
 구매 없이 참여하는 **무료 응모·경품**, 접수 중인 **AI 콘테스트·경진대회**, 받을 수 있는 **지원금·AI 혜택**을 한곳에 모은 개인용 정적 웹앱.
 
 - `index.html` — 앱 전체(HTML/CSS/JS 한 파일, 빌드 없음)
-- `data/events.json` — 무료응모 데이터(58건). 모든 항목은 공식 페이지를 직접 열어 마감 전임을 확인. `entry_easy: true`는 1~2분이면 끝나는 간편 응모(37건)
-- `data/contests.json` — AI 창작 공모전(24건). 개발·코딩 대회는 제외하고 `music`·`video`·`art`·`idea` 네 분야만. 공식 대회 페이지에서 접수 기간·상금·자격 확인(해외 대회 포함)
-- `data/benefits.json` — 지원금·세금·AI 혜택(28건, 그중 AI 크레딧·혜택 20건). 국세청·고용24·국토부·각 사 공식 안내 확인. `credit: true`는 AI 무료 크레딧·무료 티어
-- `data/ideas.json` — 아이디어·기획·네이밍·슬로건·정책제안·브랜드 아이디어 공모전(17건). 개발·코딩·해커톤과 출품료 있는 공모전은 제외. `category`는 `plan`(기획·정책)·`naming`(네이밍·슬로건)·`brand`(브랜드·캠페인)·`startup`(창업·비즈)
+- `data/events.json` — 무료응모 데이터(74건). 모든 항목은 공식 페이지를 직접 열어 마감 전임을 확인. `entry_easy: true`는 1~2분이면 끝나는 간편 응모(49건)
+- `data/contests.json` — AI 창작 공모전(33건). 개발·코딩 대회는 제외하고 `music`·`video`·`art`·`idea` 네 분야만. 공식 대회 페이지에서 접수 기간·상금·자격 확인(해외 대회 포함)
+- `data/benefits.json` — 지원금·세금·AI 혜택(45건, 그중 AI 크레딧·혜택 37건). 국세청·고용24·국토부·각 사 공식 안내 확인. `credit: true`는 AI 무료 크레딧·무료 티어
+- `data/ideas.json` — 아이디어·기획·네이밍·슬로건·정책제안·브랜드 아이디어 공모전(24건). 개발·코딩·해커톤과 출품료 있는 공모전은 제외. `category`는 `plan`(기획·정책)·`naming`(네이밍·슬로건)·`brand`(브랜드·캠페인)·`startup`(창업·비즈)
 - `images/` — 카드 썸네일(`{id}.jpg`, `contest-*.jpg`, `benefit-*.png`), 브랜드 아이콘(`brands/`), 앱 캐릭터(`avatar.png`)
 - GitHub Pages 서브패스(`/dealer-deal/`)와 로컬 루트에서 모두 동작하도록 모든 경로는 `./` 상대경로 사용
 

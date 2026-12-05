@@ -1,8 +1,25 @@
 {
- "updated": "2026-12-05T07:00:00+09:00",
- "updated_label": "2026-12-05",
- "note": "청년·직장인·주거·교통·세금 지원금과 AI 무료 크레딧·무료 이용권을 함께 모았습니다. 모든 항목은 공식 페이지에서 조건을 확인했고 개인정보는 넣지 않았습니다. 마감이 지난 항목은 없었고, 오늘 확인한 새 AI 무료 크레딧·이용권 중 공식 페이지에서 조건까지 확인된 건이 없어 목록은 그대로 두었습니다.",
+ "updated": "2026-12-06T07:00:00+09:00",
+ "updated_label": "2026-12-06",
+ "note": "청년·직장인·주거·교통·세금 지원금과 AI 무료 크레딧·무료 이용권을 함께 모았습니다. 모든 항목은 공식 페이지에서 조건을 확인했고 개인정보는 넣지 않았습니다. 마감이 지난 항목은 없었습니다. 새로 확인한 Google Antigravity 개인용 무료 플랜(주간 리셋 에이전트 할당량·Gemini 4 Hydrogen) 1건을 공식 요금 페이지에서 확인해 넣었습니다. Claude·OpenAI 신규 API 가입 크레딧은 현재 제공되지 않고, OpenAI Codex 무료 사용은 이미 Copilot Free 항목과 성격이 겹쳐 넣지 않았습니다.",
  "benefits": [
+  {
+   "id": "antigravity-free-plan",
+   "brand": "Google",
+   "channel": "앱·CLI (Google Antigravity)",
+   "title": "개인용 무료 플랜 · Google Antigravity",
+   "benefit_category": "ai",
+   "deadline": "상시",
+   "start": "2026-12-01",
+   "credit": true,
+   "summary": "구글의 AI 코딩 에이전트 Antigravity를 개인 Google 계정으로 0원에 쓸 수 있어요. 앱·CLI·IDE 확장·Python SDK에서 병렬 백그라운드 에이전트와 예약 작업을 쓰고, 기본 에이전트 할당량은 매주 다시 채워져요.",
+   "conditions": "서비스 Google Antigravity(AI 코딩 에이전트) / 제공 Google / 무료 범위 개인용 $0/월 — 매주 갱신되는 기본 에이전트 할당량과 주간 한도, Gemini 4 Hydrogen 모델, 무제한 Tab 자동완성, 앱·CLI·IDE 확장·Python SDK, 병렬 백그라운드 에이전트·서브에이전트·브라우저 사용·예약 작업 포함 / 한도 수치는 구글이 공개하지 않고 작업량에 따라 달라짐 / Google AI Pro·Ultra는 5시간마다 갱신되는 더 큰 할당량 / Google Workspace 계정에는 이 개인 요금제가 적용되지 않음 / antigravity.google에서 개인 Google 계정으로 로그인해 시작",
+   "restriction": "누구나 (개인 Google 계정)",
+   "restriction_type": null,
+   "url": "https://antigravity.google/pricing/",
+   "image": "./images/benefit-antigravity.png",
+   "verified_at": "2026-12-06"
+  },
   {
    "id": "google-flow-free",
    "brand": "Google",
