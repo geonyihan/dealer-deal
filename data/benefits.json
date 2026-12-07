@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-07T07:00:00+09:00",
-  "updated_label": "2026-12-07",
+  "updated": "2026-12-08T07:00:00+09:00",
+  "updated_label": "2026-12-08",
   "note": "청년·직장인·주거·교통·세금 지원금과 AI 무료 크레딧·무료 이용권을 함께 모았습니다. 모든 항목은 공식 페이지에서 조건을 확인했고 개인정보는 넣지 않았습니다. 마감이 지난 항목은 없었고, 공식 요금 페이지에서 확인한 AI 무료 크레딧 2건(Fish Audio·E2B)을 새로 담았습니다.",
   "benefits": [
     {
@@ -793,6 +793,40 @@
       "url": "https://e2b.dev/pricing",
       "image": "./images/benefit-e2b.png",
       "verified_at": "2026-12-07"
+    },
+    {
+      "id": "meshy-free",
+      "brand": "Meshy",
+      "channel": "공식 요금 페이지",
+      "title": "월 100 크레딧 무료 · 3D 생성",
+      "benefit_category": "ai",
+      "deadline": "상시",
+      "start": "2026-12-08",
+      "credit": true,
+      "summary": "카드 등록 없이 매달 100크레딧으로 텍스트·이미지를 3D 모델로 만들 수 있는 무료 플랜이에요. 월 최대 10개 에셋까지 만들 수 있고, 출처를 표시하면 상업적으로도 쓸 수 있습니다.",
+      "conditions": "서비스 Meshy(AI 3D 생성) / 제공 Meshy / 무료 범위 Free 플랜 월 100크레딧(매월 1일 00:00 UTC 리셋, 이월 없음), 월 최대 10개 에셋·10회 다운로드, 동시 1개 작업·낮은 대기열, Meshy 6 Lite 모델·애니메이션 20종 / 카드 등록 불필요 / 라이선스 CC BY 4.0(출처 표시 시 상업적 이용 가능) / 유료 Pro는 월 1,000크레딧·비공개 모델·상업적 이용",
+      "restriction": "누구나 (무료 Free 플랜)",
+      "restriction_type": null,
+      "url": "https://www.meshy.ai/ko/pricing",
+      "image": "./images/benefit-meshy-free.png",
+      "verified_at": "2026-12-08"
+    },
+    {
+      "id": "tripo-free",
+      "brand": "Tripo AI",
+      "channel": "공식 요금 페이지",
+      "title": "월 200 크레딧 무료 · 3D 모델",
+      "benefit_category": "ai",
+      "deadline": "상시",
+      "start": "2026-12-08",
+      "credit": true,
+      "summary": "무료 플랜으로 매달 200크레딧을 받아 3D 모델을 약 13개까지 만들 수 있어요. 카드 없이 시작하고, MCP로 AI 에이전트에서도 3D를 생성할 수 있습니다.",
+      "conditions": "서비스 Tripo AI(Tripo Studio) / 제공 Tripo / 무료 범위 Free 플랜 월 200크레딧(모델 약 13개), 월 15회 내보내기(H2.5), 모델 보관 10개, 동시 1개 작업·표준 대기열, 편집 이력 1일 / 모델 공개·비상업적 이용만(상업적 이용은 Pro) / 카드 등록 불필요 / Studio와 MCP가 크레딧 공유",
+      "restriction": "누구나 (무료 Free 플랜)",
+      "restriction_type": null,
+      "url": "https://www.tripo3d.ai/pricing",
+      "image": "./images/benefit-tripo-free.png",
+      "verified_at": "2026-12-08"
     }
   ]
 }
