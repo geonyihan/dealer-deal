@@ -1,8 +1,25 @@
 {
-  "updated": "2026-12-08T07:00:00+09:00",
-  "updated_label": "2026-12-08",
+  "updated": "2026-12-09T07:00:00+09:00",
+  "updated_label": "2026-12-09",
   "note": "청년·직장인·주거·교통·세금 지원금과 AI 무료 크레딧·무료 이용권을 함께 모았습니다. 모든 항목은 공식 페이지에서 조건을 확인했고 개인정보는 넣지 않았습니다. 마감이 지난 항목은 없었고, 공식 요금 페이지에서 확인한 AI 무료 크레딧 2건(Fish Audio·E2B)을 새로 담았습니다.",
   "benefits": [
+    {
+      "id": "lightning-model-api-free",
+      "brand": "Lightning AI",
+      "channel": "공식 문서",
+      "title": "최대 4,000만 무료 토큰 · Model API",
+      "benefit_category": "ai",
+      "deadline": "상시",
+      "start": null,
+      "credit": true,
+      "summary": "가입하면 최대 4,000만 토큰을 무료로 주는 Lightning AI의 호스팅 모델 API예요. GPT-5·Claude Opus·DeepSeek·GLM 같은 모델을 OpenAI 호환 주소 하나로 부를 수 있고, 무료 등급은 분당 15회·12만 토큰까지 허용돼요. Claude Code·OpenCode 연결 설정도 문서에 그대로 나와 있습니다.",
+      "conditions": "서비스 Lightning AI Model APIs / 제공 Lightning AI / 무료 범위 신규 사용자에게 최대 4,000만 토큰(공식 문서 표기 'up to', 계정 상태에 따라 지급량이 다를 수 있음) / 무료 등급 제한 분당 15회 요청·분당 12만 토큰 / 호출 주소 https://lightning.ai/api/v1 (OpenAI 호환), 모델명 예시 openai/gpt-5·claude-opus-4-7·deepseek-v4.1-flash·glm-5.3 / 카드 없이 시작 가능, 계정에 따라 휴대폰 인증 필요 / 무료 크레딧은 12개월 후 만료 / 기본 모델은 카탈로그의 정확한 모델명을 사용",
+      "restriction": "누구나 (이메일 가입)",
+      "restriction_type": null,
+      "url": "https://lightning.ai/docs/platform/inference/model-apis",
+      "image": "./images/benefit-lightning-model-api.png",
+      "verified_at": "2026-12-09"
+    },
     {
       "id": "junie-lite-free",
       "brand": "JetBrains",
