@@ -144,26 +144,6 @@
       "entry_easy": false
     },
     {
-      "id": "airport-social-survey",
-      "brand": "인천국제공항공사",
-      "channel": "소통24 모두의 광장",
-      "title": "기프티콘 1만원 (300명)",
-      "event_name": "인천국제공항공사 사회공헌 전략 설문조사",
-      "value_note": "모바일 기프티콘 1만원 상당 300명 추첨",
-      "prize_category": "voucher",
-      "category": "official",
-      "deadline": "2026-12-09",
-      "start": "2026-11-19",
-      "summary": "인천공항의 2027년 사회공헌 전략을 정하는 대국민 설문이에요. 모두의 광장에서 설문에 답하면 기프티콘 1만원 상당을 300명에게 보내요. 문항이 71개라 20분쯤 잡아야 해요.",
-      "conditions": "설문명 인천국제공항공사 사회공헌 전략 설문조사 / 주최 인천국제공항공사 / 마감 2026.12.9 / 대상 대한민국 국민 누구나 / 경품 모바일 기프티콘 1만원 상당 300명 추첨 / 참여 모두의 광장(옛 소통24) 로그인 후 설문 응답, 71문항·약 20분, 휴대전화 본인확인 필요 / 발표 12.21",
-      "restriction": "누구나 (모두의 광장 로그인·휴대전화 본인확인)",
-      "restriction_type": null,
-      "url": "https://modu.go.kr/front/qustnrNew/qustnrNewFrontView.do?qustnr_id=c140ac8b47b748ec863256299ac662ed",
-      "image": "./images/event-airport-social-survey.jpg",
-      "verified_at": "2026-11-30",
-      "entry_easy": true
-    },
-    {
       "id": "azur-promilia-galaxystore",
       "brand": "넥슨",
       "channel": "갤럭시 스토어",
