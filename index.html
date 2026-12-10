@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
-<title>무료응모 헌터 · AI 콘테스트 · 지원금 · 아이디어 공모전</title>
-<meta name="description" content="구매 없이 참여하는 무료응모, 접수 중인 AI 콘테스트·경진대회, 받을 수 있는 지원금·AI 혜택, 지금 접수 중인 아이디어·네이밍·정책 공모전을 한곳에 모은 개인용 큐레이션">
+<title>무료응모 헌터 · AI 콘테스트 · AI 툴 대회 · 지원금 · 아이디어 공모전</title>
+<meta name="description" content="구매 없이 참여하는 무료응모, 접수 중인 AI 콘테스트·경진대회, Suno·Higgsfield·Runway·Kling 같은 AI 툴·플랫폼이 직접 여는 공식 콘테스트, 받을 수 있는 지원금·AI 혜택, 지금 접수 중인 아이디어·네이밍·정책 공모전을 한곳에 모은 개인용 큐레이션">
 <link rel="icon" href="./images/avatar.png">
 <style>
   :root {
@@ -131,11 +131,11 @@
     color: var(--dim);
     background: var(--bg);
   }
-  /* 탭이 4개가 되어 좁은 화면에서는 건수 배지를 감추고 라벨만으로 한 줄에 맞춘다 */
+  /* 탭이 5개가 되어 좁은 화면에서는 건수 배지를 감추고 라벨만으로 한 줄에 맞춘다 */
   @media (max-width: 430px) {
-    .tabs { margin-left: -7px; margin-right: -7px; gap: 2px; }
-    .tab { font-size: 10.2px; padding: 7px 0; gap: 1px; letter-spacing: -.055em; }
-    .tab .t-ico { font-size: 10.5px; }
+    .tabs { margin-left: -9px; margin-right: -9px; gap: 1px; }
+    .tab { font-size: 9.3px; padding: 7px 0; gap: 0; letter-spacing: -.06em; }
+    .tab .t-ico { font-size: 9.5px; }
     .tab .t-c { display: none; }
   }
   .tab:hover { color: var(--ink); }
@@ -512,7 +512,7 @@
       <img class="avatar" src="./images/avatar.png" alt="무료응모 헌터 캐릭터" width="46" height="46">
       <div class="brand-text">
         <h1>무료응모 헌터</h1>
-        <p class="tagline">무료응모 · AI 콘테스트 · 지원금 · 공모전</p>
+        <p class="tagline">무료응모 · AI 콘테스트 · AI 툴 대회 · 지원금 · 공모전</p>
       </div>
       <button id="themeBtn" class="theme-btn" type="button" aria-label="다크 모드로 전환" title="다크 모드로 전환">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -532,6 +532,9 @@
       </button>
       <button class="tab" type="button" role="tab" id="tabIdeas" data-tab="ideas" aria-selected="false" aria-controls="panel" title="아이디어 공모전">
         <span class="t-ico" aria-hidden="true">💡</span><span class="t-label">아이디어 공모전</span><span class="t-c" id="countIdeas">–</span>
+      </button>
+      <button class="tab" type="button" role="tab" id="tabAitools" data-tab="aitools" aria-selected="false" aria-controls="panel" title="AI 툴 대회 (Suno·Higgsfield·Runway·Kling 등 플랫폼 공식 콘테스트)">
+        <span class="t-ico" aria-hidden="true">🌐</span><span class="t-label">AI 툴 대회</span><span class="t-c" id="countAitools">–</span>
       </button>
     </nav>
   </div>
@@ -613,6 +616,30 @@
         title="참가 자격 제한이 있는 공모전은 숨깁니다">누구나 가능</button>
     </div>
 
+    <!-- AI 툴 콘테스트 필터 -->
+    <div class="chiprow" id="aiRow" role="group" aria-label="AI 툴 콘테스트 조건·분야 필터" hidden>
+      <button class="chip" type="button" id="aiChecked" aria-pressed="false"
+        title="내가 지원 완료로 체크한 AI 툴 대회만 모아 봅니다">✅ 내가 지원한 것 <span class="pz-c" id="aiCheckedCount">0</span></button>
+      <button class="chip" type="button" id="aiHideDone" aria-pressed="false"
+        title="이미 지원한 대회는 숨깁니다">미지원만</button>
+      <span class="sortsep" aria-hidden="true"></span>
+      <button class="chip" type="button" data-aifield="all" aria-pressed="true">분야 전체</button>
+      <button class="chip" type="button" data-aifield="video" aria-pressed="false">🎬 영상</button>
+      <button class="chip" type="button" data-aifield="3d" aria-pressed="false">🧊 3D</button>
+      <button class="chip" type="button" id="aiAnyOnly" aria-pressed="false"
+        title="플랫폼 유료 구독 같은 조건이 붙은 대회는 숨깁니다">누구나 가능</button>
+    </div>
+    <div class="chiprow" id="aiPlatRow" role="group" aria-label="AI 플랫폼별 필터" hidden>
+      <button class="chip" type="button" data-aiplat="all" aria-pressed="true">플랫폼 전체</button>
+      <button class="chip" type="button" data-aiplat="higgsfield" aria-pressed="false">Higgsfield</button>
+      <button class="chip" type="button" data-aiplat="kling" aria-pressed="false">Kling</button>
+      <button class="chip" type="button" data-aiplat="runway" aria-pressed="false">Runway</button>
+      <button class="chip" type="button" data-aiplat="elevenlabs" aria-pressed="false">ElevenLabs</button>
+      <button class="chip" type="button" data-aiplat="meshy" aria-pressed="false">Meshy</button>
+      <button class="chip" type="button" data-aiplat="akool" aria-pressed="false">AKOOL</button>
+      <button class="chip" type="button" data-aiplat="showrunner" aria-pressed="false">Showrunner</button>
+    </div>
+
     <div class="sortrow">
       <span class="sortgroup">
         <span class="sortlabel" aria-hidden="true">정렬</span>
@@ -672,6 +699,12 @@
   var LS_I_SORT = "dealer_deal_idea_sort_v1";
   var LS_I_ANY = "dealer_deal_idea_any_v1";
   var LS_I_HIDE = "dealer_deal_idea_hide_v1";
+  var LS_AI_CHECKED = "dealer_deal_aitools_checked_v1";
+  var LS_AI_PLAT = "dealer_deal_aitools_plat_v1";
+  var LS_AI_FIELD = "dealer_deal_aitools_field_v1";
+  var LS_AI_SORT = "dealer_deal_aitools_sort_v1";
+  var LS_AI_ANY = "dealer_deal_aitools_any_v1";
+  var LS_AI_HIDE = "dealer_deal_aitools_hide_v1";
 
   /* 경품별 분류 ----------------------------------------------------------- */
   var PRIZE = [
@@ -751,20 +784,57 @@
     startup: "startup", business: "startup", biz: "startup", venture: "startup"
   };
 
+  /* AI 툴·플랫폼 콘테스트 ---------------------------------------------- */
+  var PLATS = [
+    { key: "all", label: "플랫폼 전체" },
+    { key: "higgsfield", label: "Higgsfield" },
+    { key: "kling", label: "Kling" },
+    { key: "runway", label: "Runway" },
+    { key: "elevenlabs", label: "ElevenLabs" },
+    { key: "meshy", label: "Meshy" },
+    { key: "akool", label: "AKOOL" },
+    { key: "showrunner", label: "Showrunner" }
+  ];
+  var PLAT_LABEL = {
+    higgsfield: "Higgsfield", kling: "Kling", runway: "Runway", elevenlabs: "ElevenLabs",
+    meshy: "Meshy", akool: "AKOOL", showrunner: "Showrunner", suno: "Suno", luma: "Luma",
+    pika: "Pika", hailuo: "Hailuo", udio: "Udio", civitai: "Civitai", midjourney: "Midjourney"
+  };
+  var AI_FIELDS = [
+    { key: "all", label: "분야 전체" },
+    { key: "video", label: "영상" },
+    { key: "3d", label: "3D" }
+  ];
+  var AI_FIELD_LABEL = { video: "🎬 영상", "3d": "🧊 3D" };
+  var AI_FIELD_PLAIN = { video: "영상", "3d": "3D" };
+  var AI_FIELD_ALIAS = {
+    video: "video", film: "video", movie: "video", short: "video", music: "video", ad: "video",
+    "3d": "3d", three3d: "3d", "3dimension": "3d", model: "3d", "3d-print": "3d"
+  };
+  var PLAT_ALIAS = {
+    higgsfield: "higgsfield", higgs: "higgsfield",
+    kling: "kling", klingai: "kling",
+    runway: "runway", runwayml: "runway",
+    elevenlabs: "elevenlabs", chroma: "elevenlabs", chromaawards: "elevenlabs",
+    meshy: "meshy", zaxis: "meshy",
+    akool: "akool", showrunner: "showrunner", fable: "showrunner"
+  };
+
   var state = {
     tab: "events",
-    q: { events: "", contests: "", benefits: "", ideas: "" },
-    data: { events: [], contests: [], benefits: [], ideas: [] },
-    loaded: { events: false, contests: false, benefits: false, ideas: false },
-    failed: { events: false, contests: false, benefits: false, ideas: false },
-    updated: { events: "", contests: "", benefits: "", ideas: "" },
+    q: { events: "", contests: "", benefits: "", ideas: "", aitools: "" },
+    data: { events: [], contests: [], benefits: [], ideas: [], aitools: [] },
+    loaded: { events: false, contests: false, benefits: false, ideas: false, aitools: false },
+    failed: { events: false, contests: false, benefits: false, ideas: false, aitools: false },
+    updated: { events: "", contests: "", benefits: "", ideas: "", aitools: "" },
     entered: {},
-    checked: { contests: {}, benefits: {}, ideas: {} },
+    checked: { contests: {}, benefits: {}, ideas: {}, aitools: {} },
     open: {},
     events: { cat: "all", prize: "all", sort: "deadline", hideDone: false, anyOnly: false, enteredOnly: false, easyOnly: false },
     contests: { field: "all", sort: "deadline", hideDone: false, anyOnly: false, checkedOnly: false },
     benefits: { cat: "all", sort: "rec", hideDone: false, anyOnly: false, checkedOnly: false },
-    ideas: { cat: "all", sort: "deadline", hideDone: false, anyOnly: false, checkedOnly: false }
+    ideas: { cat: "all", sort: "deadline", hideDone: false, anyOnly: false, checkedOnly: false },
+    aitools: { plat: "all", field: "all", sort: "deadline", hideDone: false, anyOnly: false, checkedOnly: false }
   };
 
   function readJSON(key, fallback) {
@@ -872,6 +942,35 @@
     c = ICAT_ALIAS[c] || c;
     return ICAT_LABEL[c] ? c : "plan";
   }
+  /* AI 툴 대회: 플랫폼·분야 */
+  var PLAT_RX = [
+    ["higgsfield", /higgsfield|힉스필드|히그스필드/i],
+    ["kling", /kling|클링/i],
+    ["runway", /runway|런웨이/i],
+    ["elevenlabs", /elevenlabs|일레븐랩스|chroma/i],
+    ["meshy", /meshy|메시\b/i],
+    ["akool", /akool/i],
+    ["showrunner", /showrunner|fable/i]
+  ];
+  function platOf(ev) {
+    var c = String(ev.platform || "").toLowerCase().trim();
+    c = PLAT_ALIAS[c] || c;
+    if (PLAT_LABEL[c]) return c;
+    var hay = [ev.brand, ev.channel, ev.event_name].join(" ");
+    for (var i = 0; i < PLAT_RX.length; i++) {
+      if (PLAT_RX[i][1].test(hay)) return PLAT_RX[i][0];
+    }
+    return "";
+  }
+  function platName(ev) {
+    var c = platOf(ev);
+    return PLAT_LABEL[c] || "AI 툴";
+  }
+  function aifieldOf(ev) {
+    var c = String(ev.field || "").toLowerCase().trim();
+    c = AI_FIELD_ALIAS[c] || c;
+    return AI_FIELD_PLAIN[c] ? c : "video";
+  }
 
   /* ---------- tab config ---------- */
   function cfg(kind) {
@@ -907,7 +1006,15 @@
                 empty: "조건에 맞는 공모전이 없습니다. 검색어나 필터를 바꿔 보세요.",
                 search: "공모전·주최·상금 검색 (네이밍, 정책, 창업)",
                 note: "모든 공모전은 주최 공식 페이지를 직접 열어 2026-11-25 기준 접수 중임을 확인한 것만 실었습니다. 개발·코딩·해커톤과 출품료가 있는 공모전은 넣지 않았습니다. 접수 전 마감 시각·자격·제출물은 공식 페이지에서 한 번 더 확인하세요.",
-                countLabel: "응모 체크", checkWord: "응모", go: "공식 페이지에서 접수" }
+                countLabel: "응모 체크", checkWord: "응모", go: "공식 페이지에서 접수" },
+      aitools: { st: state.aitools, checked: state.checked.aitools, live: "접수 중인 AI 툴 콘테스트", mine: "내가 지원한 대회", cond: "대회 상세",
+                emptyMine: "아직 지원 완료로 체크한 AI 툴 대회가 없습니다. 카드 오른쪽 아래 ‘지원 체크’를 누르면 여기에 모입니다.",
+                emptyMineFiltered: "지원한 대회 중에는 지금 조건에 맞는 항목이 없습니다. 검색어나 필터를 바꿔 보세요.",
+                emptyHide: "미지원 대회가 없습니다. ‘미지원만’을 끄면 지원한 것까지 보입니다.",
+                empty: "조건에 맞는 AI 툴 대회가 없습니다. 검색어나 플랫폼·분야 필터를 바꿔 보세요.",
+                search: "플랫폼·대회·상금 검색 (Higgsfield, Kling, $500,000)",
+                note: "Suno·Higgsfield·Runway·Kling·ElevenLabs 같은 AI 툴·플랫폼이 직접 여는 공식 콘테스트만, 공식 페이지를 열어 2026-12-10 기준 접수 중임을 확인한 것으로 실었습니다. AI 콘테스트 탭과 겹치는 대회는 두 탭 모두에 나옵니다. 마감 시각은 대회 상세에 한국시간으로 적어 두었으니 제출 전에 한 번 더 확인하세요.",
+                countLabel: "지원 체크", checkWord: "지원", go: "공식 페이지에서 지원" }
     }[kind];
   }
 
@@ -930,6 +1037,9 @@
       if (!(c.st.field === "all" || fieldOf(ev) === c.st.field)) return false;
     } else if (kind === "ideas") {
       if (!(c.st.cat === "all" || icatOf(ev) === c.st.cat)) return false;
+    } else if (kind === "aitools") {
+      if (!(c.st.plat === "all" || platOf(ev) === c.st.plat)) return false;
+      if (!(c.st.field === "all" || aifieldOf(ev) === c.st.field)) return false;
     } else {
       if (!(c.st.cat === "all" || bcatOf(ev) === c.st.cat)) return false;
     }
@@ -937,7 +1047,7 @@
     if (q) {
       var hay = [ev.brand, ev.title, ev.event_name, ev.channel, ev.value_note, ev.prize_note,
         ev.summary, ev.conditions, ev.category, ev.field, ev.benefit_category, ev.restriction,
-        ICAT_PLAIN[ev.category] || "", ICAT_PLAIN[icatOf(ev)]]
+        ICAT_PLAIN[ev.category] || "", ICAT_PLAIN[icatOf(ev)], platName(ev), AI_FIELD_PLAIN[aifieldOf(ev)]]
         .join(" ").toLowerCase();
       var ok = q.toLowerCase().split(/\s+/).filter(Boolean).every(function (t) { return hay.indexOf(t) !== -1; });
       if (!ok) return false;
@@ -978,23 +1088,26 @@
   /* 칩 개수: 마감 전 + 검색어 + 다른 필터 기준(자기 칩은 제외) */
   function chipCounts(kind) {
     var counts = { all: 0 };
-    var keys = kind === "events" ? PRIZE_ORDER : kind === "contests" ? ["music", "video", "art", "idea"] : kind === "ideas" ? ICAT_ORDER : ["ai", "subsidy", "tax", "life"];
+    var keys = kind === "events" ? PRIZE_ORDER : kind === "contests" ? ["music", "video", "art", "idea"] : kind === "ideas" ? ICAT_ORDER : kind === "aitools" ? ["video", "3d"] : ["ai", "subsidy", "tax", "life"];
     keys.forEach(function (k) { counts[k] = 0; });
     var c = cfg(kind);
-    var saved = kind === "events" ? c.st.prize : kind === "contests" ? c.st.field : c.st.cat;
+    var saved = kind === "events" ? c.st.prize : kind === "contests" ? c.st.field : kind === "aitools" ? c.st.field : c.st.cat;
+    var savedPlat = kind === "aitools" ? c.st.plat : "all";
     var savedQ = state.q[kind];
     liveEvents(kind).forEach(function (ev) {
       if (kind === "events") c.st.prize = "all";
       else if (kind === "contests") c.st.field = "all";
+      else if (kind === "aitools") { c.st.field = "all"; }
       else c.st.cat = "all";
       state.q[kind] = savedQ;
       if (!matches(kind, ev)) return;
       counts.all++;
-      var k = kind === "events" ? prizeOf(ev) : kind === "contests" ? fieldOf(ev) : kind === "ideas" ? icatOf(ev) : bcatOf(ev);
+      var k = kind === "events" ? prizeOf(ev) : kind === "contests" ? fieldOf(ev) : kind === "ideas" ? icatOf(ev) : kind === "aitools" ? aifieldOf(ev) : bcatOf(ev);
       counts[k] = (counts[k] || 0) + 1;
     });
     if (kind === "events") c.st.prize = saved;
     else if (kind === "contests") c.st.field = saved;
+    else if (kind === "aitools") { c.st.field = saved; }
     else c.st.cat = saved;
     return counts;
   }
@@ -1022,6 +1135,8 @@
       parts = [FIELD_PLAIN[fieldOf(ev)], deadlineLabel(ev)];
     } else if (kind === "ideas") {
       parts = [ICAT_PLAIN[icatOf(ev)], deadlineLabel(ev)];
+    } else if (kind === "aitools") {
+      parts = [platName(ev), AI_FIELD_PLAIN[aifieldOf(ev)], deadlineLabel(ev)];
     } else {
       parts = [BCAT_PLAIN[bcatOf(ev)], deadlineLabel(ev)];
     }
@@ -1057,6 +1172,7 @@
     if (kind === "contests") art.setAttribute("data-field", fieldOf(ev));
     if (kind === "benefits") art.setAttribute("data-bcat", bcatOf(ev));
     if (kind === "ideas") art.setAttribute("data-icat", icatOf(ev));
+    if (kind === "aitools") art.setAttribute("data-aiplat", platOf(ev));
 
     var top = el("div", "row-top");
     var text = el("div", "row-text");
@@ -1143,10 +1259,10 @@
     var doneBtn = el("button", "done-toggle");
     doneBtn.type = "button";
     doneBtn.setAttribute("aria-pressed", String(isDone));
-    var labelOff = kind === "contests" ? "지원 체크" : kind === "benefits" ? "확인 체크" : "응모 체크";
-    var labelOn = kind === "contests" ? "지원 완료" : kind === "benefits" ? "확인함" : "응모 완료";
-    var ariaOn = kind === "contests" ? " 지원 완료 취소" : kind === "benefits" ? " 확인 완료 취소" : " 응모 완료 취소";
-    var ariaOff = kind === "contests" ? " 지원 완료로 체크" : kind === "benefits" ? " 확인 완료로 체크" : " 응모 완료로 체크";
+    var labelOff = kind === "contests" ? "지원 체크" : kind === "benefits" ? "확인 체크" : kind === "aitools" ? "지원 체크" : "응모 체크";
+    var labelOn = kind === "contests" ? "지원 완료" : kind === "benefits" ? "확인함" : kind === "aitools" ? "지원 완료" : "응모 완료";
+    var ariaOn = kind === "contests" ? " 지원 완료 취소" : kind === "benefits" ? " 확인 완료 취소" : kind === "aitools" ? " 지원 완료 취소" : " 응모 완료 취소";
+    var ariaOff = kind === "contests" ? " 지원 완료로 체크" : kind === "benefits" ? " 확인 완료로 체크" : kind === "aitools" ? " 지원 완료로 체크" : " 응모 완료로 체크";
     doneBtn.setAttribute("aria-label", ev.title + (isDone ? ariaOn : ariaOff));
     if (isDone) doneBtn.title = whenLabel(checkedIso, c.checkWord) + " · 누르면 취소";
     doneBtn.appendChild(el("span", "dot"));
@@ -1160,7 +1276,7 @@
       if (next) store[ev.id] = new Date().toISOString();
       else delete store[ev.id];
       writeJSON(kind === "events" ? LS_ENTERED : kind === "contests" ? LS_CONTEST_CHECKED
-        : kind === "ideas" ? LS_IDEA_CHECKED : LS_BENEFIT_CHECKED, store);
+        : kind === "ideas" ? LS_IDEA_CHECKED : kind === "aitools" ? LS_AI_CHECKED : LS_BENEFIT_CHECKED, store);
       doneBtn.setAttribute("aria-pressed", String(next));
       doneBtn.setAttribute("aria-label", ev.title + (next ? ariaOn : ariaOff));
       doneBtn.querySelector(".dt-label").textContent = next ? labelOn : labelOff;
@@ -1275,6 +1391,12 @@
     [].forEach.call(document.querySelectorAll("#ideaRow .chip[data-icat]"), function (b) {
       b.setAttribute("aria-pressed", String(b.dataset.icat === state.ideas.cat));
     });
+    [].forEach.call(document.querySelectorAll("#aiRow .chip[data-aifield]"), function (b) {
+      b.setAttribute("aria-pressed", String(b.dataset.aifield === state.aitools.field));
+    });
+    [].forEach.call(document.querySelectorAll("#aiPlatRow .chip[data-aiplat]"), function (b) {
+      b.setAttribute("aria-pressed", String(b.dataset.aiplat === state.aitools.plat));
+    });
     [].forEach.call(document.querySelectorAll(".sortrow .chip[data-sort]"), function (b) {
       b.setAttribute("aria-pressed", String(b.dataset.sort === cfg(kind).st.sort));
     });
@@ -1291,6 +1413,9 @@
     document.getElementById("ideasAnyOnly").setAttribute("aria-pressed", String(state.ideas.anyOnly));
     document.getElementById("ideasChecked").setAttribute("aria-pressed", String(state.ideas.checkedOnly));
     document.getElementById("ideasHideDone").setAttribute("aria-pressed", String(state.ideas.hideDone));
+    document.getElementById("aiAnyOnly").setAttribute("aria-pressed", String(state.aitools.anyOnly));
+    document.getElementById("aiChecked").setAttribute("aria-pressed", String(state.aitools.checkedOnly));
+    document.getElementById("aiHideDone").setAttribute("aria-pressed", String(state.aitools.hideDone));
 
     document.getElementById("enteredCount").textContent = state.loaded.events ? String(checkedLiveCount("events")) : "–";
     var easyCountEl = document.getElementById("easyCount");
@@ -1307,17 +1432,22 @@
     document.getElementById("contestsCheckedCount").textContent = state.loaded.contests ? String(checkedLiveCount("contests")) : "–";
     document.getElementById("benefitsCheckedCount").textContent = state.loaded.benefits ? String(checkedLiveCount("benefits")) : "–";
     document.getElementById("ideasCheckedCount").textContent = state.loaded.ideas ? String(checkedLiveCount("ideas")) : "–";
+    document.getElementById("aiCheckedCount").textContent = state.loaded.aitools ? String(checkedLiveCount("aitools")) : "–";
 
     document.getElementById("countEvents").textContent = state.loaded.events ? String(liveEvents("events").length) : "–";
     document.getElementById("countContests").textContent = state.loaded.contests ? String(liveEvents("contests").length) : "–";
     document.getElementById("countBenefits").textContent = state.loaded.benefits ? String(liveEvents("benefits").length) : "–";
     document.getElementById("countIdeas").textContent = state.loaded.ideas ? String(liveEvents("ideas").length) : "–";
+    document.getElementById("countAitools").textContent = state.loaded.aitools ? String(liveEvents("aitools").length) : "–";
 
     document.getElementById("countDone").textContent = state.loaded[kind] ? String(checkedLiveCount(kind)) : "0";
     document.getElementById("footCountLabel").textContent = cfg(kind).countLabel;
   }
 
   /* ---------- controls ---------- */
+  var KEY_SORT = { events: LS_SORT, contests: LS_C_SORT, benefits: LS_B_SORT, ideas: LS_I_SORT, aitools: LS_AI_SORT };
+  var KEY_HIDE = { events: LS_HIDE, contests: LS_C_HIDE, benefits: LS_B_HIDE, ideas: LS_I_HIDE, aitools: LS_AI_HIDE };
+  var KEY_ANY = { events: LS_ANY, contests: LS_C_ANY, benefits: LS_B_ANY, ideas: LS_I_ANY, aitools: LS_AI_ANY };
   function setPrize(key) {
     if (key !== "all" && PRIZE_ORDER.indexOf(key) === -1) key = "all";
     state.events.prize = key;
@@ -1331,9 +1461,7 @@
   }
   function setSort(sort) {
     cfg(state.tab).st.sort = sort;
-    var key = state.tab === "events" ? LS_SORT : state.tab === "contests" ? LS_C_SORT
-      : state.tab === "benefits" ? LS_B_SORT : LS_I_SORT;
-    writeJSON(key, sort);
+    writeJSON(KEY_SORT[state.tab], sort);
     render();
   }
   function setHideDone(on) {
@@ -1343,15 +1471,13 @@
       if (state.tab === "events") st.enteredOnly = false;
       else st.checkedOnly = false;
     }
-    writeJSON(state.tab === "events" ? LS_HIDE : state.tab === "contests" ? LS_C_HIDE
-      : state.tab === "benefits" ? LS_B_HIDE : LS_I_HIDE, on);
+    writeJSON(KEY_HIDE[state.tab], on);
     render();
   }
   function setAnyOnly(on) {
     var st = cfg(state.tab).st;
     st.anyOnly = on;
-    writeJSON(state.tab === "events" ? LS_ANY : state.tab === "contests" ? LS_C_ANY
-      : state.tab === "benefits" ? LS_B_ANY : LS_I_ANY, on);
+    writeJSON(KEY_ANY[state.tab], on);
     render();
   }
   function setEasyOnly(on) {
@@ -1363,12 +1489,23 @@
     var st = cfg(state.tab).st;
     if (state.tab === "events") {
       st.enteredOnly = on;
-      if (on && st.hideDone) { st.hideDone = false; writeJSON(LS_HIDE, false); }
+      if (on && st.hideDone) { st.hideDone = false; writeJSON(KEY_HIDE.events, false); }
     } else {
       st.checkedOnly = on;
-      if (on && st.hideDone) { st.hideDone = false; writeJSON(state.tab === "contests" ? LS_C_HIDE
-        : state.tab === "benefits" ? LS_B_HIDE : LS_I_HIDE, false); }
+      if (on && st.hideDone) { st.hideDone = false; writeJSON(KEY_HIDE[state.tab], false); }
     }
+    render();
+  }
+  function setAiPlat(key) {
+    if (key !== "all" && !PLAT_LABEL[key]) key = "all";
+    state.aitools.plat = key;
+    writeJSON(LS_AI_PLAT, key);
+    render();
+  }
+  function setAiField(key) {
+    if (key !== "all" && !AI_FIELD_PLAIN[key]) key = "all";
+    state.aitools.field = key;
+    writeJSON(LS_AI_FIELD, key);
     render();
   }
   function setField(key) {
@@ -1408,6 +1545,8 @@
     document.getElementById("contestRow").hidden = tab !== "contests";
     document.getElementById("benefitRow").hidden = tab !== "benefits";
     document.getElementById("ideaRow").hidden = tab !== "ideas";
+    document.getElementById("aiRow").hidden = tab !== "aitools";
+    document.getElementById("aiPlatRow").hidden = tab !== "aitools";
     [].forEach.call(document.querySelectorAll(".sortrow .chip[data-sort]"), function (b) {
       var s = b.dataset.sort;
       if (tab === "benefits") b.hidden = !(s === "rec" || s === "deadline");
@@ -1457,6 +1596,12 @@
     [].forEach.call(document.querySelectorAll("#ideaRow .chip[data-icat]"), function (b) {
       b.addEventListener("click", function () { setIdeaCat(b.dataset.icat); });
     });
+    [].forEach.call(document.querySelectorAll("#aiRow .chip[data-aifield]"), function (b) {
+      b.addEventListener("click", function () { setAiField(b.dataset.aifield); });
+    });
+    [].forEach.call(document.querySelectorAll("#aiPlatRow .chip[data-aiplat]"), function (b) {
+      b.addEventListener("click", function () { setAiPlat(b.dataset.aiplat); });
+    });
     [].forEach.call(document.querySelectorAll(".sortrow .chip[data-sort]"), function (b) {
       b.addEventListener("click", function () { setSort(b.dataset.sort); });
     });
@@ -1473,6 +1618,9 @@
     document.getElementById("ideasHideDone").addEventListener("click", function () { setHideDone(!state.ideas.hideDone); });
     document.getElementById("ideasChecked").addEventListener("click", function () { setCheckedOnly(!state.ideas.checkedOnly); });
     document.getElementById("ideasAnyOnly").addEventListener("click", function () { setAnyOnly(!state.ideas.anyOnly); });
+    document.getElementById("aiHideDone").addEventListener("click", function () { setHideDone(!state.aitools.hideDone); });
+    document.getElementById("aiChecked").addEventListener("click", function () { setCheckedOnly(!state.aitools.checkedOnly); });
+    document.getElementById("aiAnyOnly").addEventListener("click", function () { setAnyOnly(!state.aitools.anyOnly); });
     document.getElementById("themeBtn").addEventListener("click", function () {
       var next = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
       applyTheme(next);
@@ -1523,6 +1671,7 @@
     state.checked.contests = loadChecks(LS_CONTEST_CHECKED);
     state.checked.benefits = loadChecks(LS_BENEFIT_CHECKED);
     state.checked.ideas = loadChecks(LS_IDEA_CHECKED);
+    state.checked.aitools = loadChecks(LS_AI_CHECKED);
 
     state.events.cat = readJSON(LS_CAT, "all") || "all";
     state.events.sort = readJSON(LS_SORT, "deadline") || "deadline";
@@ -1547,6 +1696,13 @@
     state.ideas.sort = readJSON(LS_I_SORT, "deadline") === "new" ? "new" : "deadline";
     state.ideas.anyOnly = !!readJSON(LS_I_ANY, false);
     state.ideas.hideDone = !!readJSON(LS_I_HIDE, false);
+    var ap = readJSON(LS_AI_PLAT, "all");
+    state.aitools.plat = PLAT_LABEL[ap] ? ap : "all";
+    var af = readJSON(LS_AI_FIELD, "all");
+    state.aitools.field = AI_FIELD_PLAIN[af] ? af : "all";
+    state.aitools.sort = readJSON(LS_AI_SORT, "deadline") === "new" ? "new" : "deadline";
+    state.aitools.anyOnly = !!readJSON(LS_AI_ANY, false);
+    state.aitools.hideDone = !!readJSON(LS_AI_HIDE, false);
     state.events.easyOnly = !!readJSON(LS_EASY, false);
 
     buildPrizeChips();
@@ -1554,11 +1710,11 @@
 
     var initial = "events";
     var hash = (location.hash || "").replace("#", "");
-    if (["events", "contests", "benefits", "ideas"].indexOf(hash) !== -1) initial = hash;
+    if (["events", "contests", "benefits", "ideas", "aitools"].indexOf(hash) !== -1) initial = hash;
     else {
       var savedTab = null;
       try { savedTab = localStorage.getItem(LS_TAB); } catch (e) {}
-      if (["events", "contests", "benefits", "ideas"].indexOf(savedTab) !== -1) initial = savedTab;
+      if (["events", "contests", "benefits", "ideas", "aitools"].indexOf(savedTab) !== -1) initial = savedTab;
     }
     state.tab = initial;
     setTab(initial, false);
@@ -1567,7 +1723,8 @@
       { kind: "events", url: "./data/events.json", key: "events" },
       { kind: "contests", url: "./data/contests.json", key: "contests" },
       { kind: "benefits", url: "./data/benefits.json", key: "benefits" },
-      { kind: "ideas", url: "./data/ideas.json", key: "ideas" }
+      { kind: "ideas", url: "./data/ideas.json", key: "ideas" },
+      { kind: "aitools", url: "./data/aitools.json", key: "aitools" }
     ];
     files.forEach(function (f) {
       fetch(f.url, { cache: "no-cache" })
