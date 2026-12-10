@@ -385,7 +385,17 @@
     color: var(--body);
     line-height: 1.6;
     letter-spacing: -.01em;
-    word-break: keep-all;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    overflow-wrap: anywhere;
+    cursor: pointer;
+  }
+  .how.is-open {
+    display: block;
+    -webkit-line-clamp: unset;
+    overflow: visible;
   }
   .how .arrow { color: var(--dim); padding: 0 1px; }
 
@@ -1215,7 +1225,10 @@
     top.appendChild(thumb);
     art.appendChild(top);
 
-    art.appendChild(el("p", "how", ev.summary));
+    var howEl = el("p", "how", ev.summary);
+    howEl.title = "누르면 전체 내용을 펼쳐 봅니다";
+    howEl.addEventListener("click", function () { howEl.classList.toggle("is-open"); });
+    art.appendChild(howEl);
 
     var condOpen = !!state.open[kind + ":" + ev.id];
     var condLabel = c.cond || "상세 조건";
