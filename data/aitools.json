@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-14T07:00:00+09:00",
- "updated_label": "2026-12-14",
- "note": "AI 툴·플랫폼이 직접 여는 공식 콘테스트만 수록했습니다. 2026-12-14에 Higgsfield·Kling·Runway·ElevenLabs Chroma·Meshy·AKOOL·Showrunner 공식 페이지를 확인했고, Higgsfield Runtime 해커톤(12/13 마감)을 정리했습니다. Higgsfield는 프롬프트 배틀과 WCC#8(12/16 마감)이 진행 중이고 새 주간 챌린지는 아직 열리지 않았습니다.",
+ "updated": "2026-12-15T07:00:00+09:00",
+ "updated_label": "2026-12-15",
+ "note": "AI 툴·플랫폼이 직접 여는 공식 콘테스트만 수록했습니다. 2026-12-15에 Higgsfield·Showrunner 공식 페이지를 확인해 Higgsfield 프롬프트 배틀·WCC#8(12/16 마감)이 진행 중임을 확인했고, Showrunner 고시프 고블린은 공식 페이지 기준 마감이 2027-02-26으로 정정했습니다.",
  "aitools": [
   {
    "id": "higgsfield-prompt-battle",
@@ -99,14 +99,14 @@
    "field": "video",
    "global": true,
    "start": "2026-08-05",
-   "deadline": "2026-12-15",
-   "summary": "쇼러너 스튜디오가 여는 세계관 단편 대회예요. 이야기는 '리퍼 닥의 의자에 손님이 앉는 순간'에서 시작해야 하고, 2~20분이면 돼요. 최고작 $15,000 등 총 $20,000을 주고, 결과는 2027년 1월 15일에 나와요.",
-   "conditions": "대회명 Gossip Goblin Competition / 주최 Showrunner (Fable Studio) / 접수 2026.8.5 ~ 12.15(화) 23:59 PST (한국시간 12.16(수) 16:59 마감) / 발표 2027.1.15 / 자격 Showrunner Studio 활성 구독자, 만 18세 이상 / 형식 2~20분, 장르 자유 / 규칙 Showrunner Studio에서 제작, 공식 고시프 고블린 대회 워터마크 삽입, 출품 전까지 SNS 게시 금지(게시 시에도 워터마크 유지), 이야기는 의자에 앉는 장면에서 시작 / 시상 Best Film $15,000 · People's Choice $2,000 · Best Screenplay $1,000 · Best Visuals $1,000 · Best Performance $1,000 / 참가비 없음(구독료 별도)",
+   "deadline": "2027-02-26",
+   "summary": "쇼러너 스튜디오가 여는 세계관 단편 대회예요. 이야기는 '리퍼 닥의 의자에 손님이 앉는 순간'에서 시작해야 하고, 2~20분이면 돼요. 최고작 $15,000 등 총 $20,000을 주고, 결과 발표 일정은 공식 페이지에 아직 없어요.",
+   "conditions": "대회명 Gossip Goblin Competition / 주최 Showrunner (Fable Studio) / 접수 2026.8.5 ~ 2027.2.26(금) (공식 대회 페이지 'Submissions close February 26, 2027') / 자격 Showrunner Studio 활성 구독자, 만 18세 이상 / 형식 2~20분, 장르 자유 / 규칙 Showrunner Studio에서 제작, 공식 고시프 고블린 대회 워터마크 삽입, 출품 전까지 SNS 게시 금지(게시 시에도 워터마크 유지), 이야기는 의자에 앉는 장면에서 시작 / 시상 Best Film $15,000 · People's Choice $2,000 · Best Screenplay $1,000 · Best Visuals $1,000 · Best Performance $1,000 / 참가비 없음(구독료 별도)",
    "restriction": "Showrunner Studio 활성 구독자 (만 18세 이상)",
    "restriction_type": "paid",
    "url": "https://www.showrunnerstudio.com/gossip-goblin",
    "image": "./images/aitool-showrunner-goblin.jpg",
-   "verified_at": "2026-12-10"
+   "verified_at": "2026-12-15"
   },
   {
    "id": "chroma-awards-s2",
