@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-15T07:00:00+09:00",
- "updated_label": "2026-12-15",
- "note": "AI 툴·플랫폼이 직접 여는 공식 콘테스트만 수록했습니다. 2026-12-15에 Higgsfield·Showrunner 공식 페이지를 확인해 Higgsfield 프롬프트 배틀·WCC#8(12/16 마감)이 진행 중임을 확인했고, Showrunner 고시프 고블린은 공식 페이지 기준 마감이 2027-02-26으로 정정했습니다.",
+ "updated": "2026-12-16T07:00:00+09:00",
+ "updated_label": "2026-12-16",
+ "note": "AI 툴·플랫폼이 직접 여는 공식 콘테스트만 수록했습니다. 2026-12-16에 Higgsfield·Kling·Runway·ElevenLabs(Chroma Awards)·Meshy·AKOOL·Showrunner·Magnific·AZ8 공식 페이지를 직접 열어 접수 중임을 확인했고, Higgsfield WCC#8(Close Enough)은 접수(12.9~12.15)가 끝나 수상작 발표일(12.16)만 남아 정리했습니다. Higgsfield Prompt Battle은 공식 규칙대로 12.16 20:00 UTC(한국시간 12.17 05:00)까지 접수 중이에요.",
  "aitools": [
   {
    "id": "higgsfield-prompt-battle",
@@ -22,28 +22,7 @@
    "restriction_type": "paid",
    "url": "https://higgsfield.ai/contests/arena",
    "image": "./images/aitool-higgsfield-prompt-battle.jpg",
-   "verified_at": "2026-12-10"
-  },
-  {
-   "id": "higgsfield-wcc8-close-enough",
-   "brand": "Higgsfield",
-   "channel": "온라인 · Cinema Studio 프로젝트 제출",
-   "platform": "higgsfield",
-   "title": "총 30만 크레딧 · 120초 클로즈업 영상",
-   "event_name": "WCC#8: Close Enough (Weekly Creative Challenge)",
-   "value_note": "1위 100,000 크레딧 · 2위 70,000 · 3위 40,000 · 가작 5명 각 15,000",
-   "prize_note": "총 300,000 Higgsfield 크레딧 — 1위 100,000 · 2위 70,000 · 3위 40,000 · 가작 5명 각 15,000 · 스타일 챔피언 15,000",
-   "field": "video",
-   "global": true,
-   "start": "2026-12-09",
-   "deadline": "2026-12-16",
-   "summary": "매주 새 브리프로 여는 히그스필드 위클리 챌린지 이번 주 주제는 '클로즈업'이에요. 정확히 120초, 허리 위 미디엄 숏보다 넓은 화면은 안 되고, 최소 한 샷은 비디오-투-비디오로 이어 붙여야 해요. 심사는 '가까이서 봐도 진짜 영상처럼 보이는가'예요.",
-   "conditions": "챌린지명 WCC#8: Close Enough / 주최 Higgsfield / 접수 2026.12.9(수) ~ 12.15(화) 16:59 UTC (한국시간 2026.12.16(수) 01:59 마감, 공식 콘테스트 페이지 표기 \"Open until Dec 16\") / 심사 12.15~16, 발표 12.16 / 자격 Higgsfield 계정 보유(무료·유료 모두), 만 18세 이상 / 형식 정확히 120초, 가로 16:9 또는 21:9 / 제작 모든 샷을 Cinema Studio에서 생성(직접 찍은 영상은 레퍼런스·비디오-투-비디오 소스로만), 최소 1개 샷은 비디오-투-비디오로 같은 동작 이어가기, 포토리얼 실사 느낌 1가지 톤 유지, 화면은 미디엄 숏(허리 위)보다 넓게 잡지 않기, 외부 편집 허용 / 시상 1위 100,000 · 2위 70,000 · 3위 40,000 · 가작 5명 각 15,000 · 스타일 챔피언 15,000 크레딧(총 300,000) / 참가비 없음",
-   "restriction": "만 18세 이상 전 세계 누구나 (Higgsfield 계정 무료 가능)",
-   "restriction_type": "age",
-   "url": "https://higgsfield.ai/contests/wcc-close-enough",
-   "image": "./images/aitool-higgsfield-wcc8.jpg",
-   "verified_at": "2026-12-13"
+   "verified_at": "2026-12-16"
   },
   {
    "id": "kling-holiday-sparks-11",
@@ -64,7 +43,7 @@
    "restriction_type": "account",
    "url": "https://kling.ai/app/activity-zone?id=956680023019237402",
    "image": "./images/aitool-kling-holiday-sparks.jpg",
-   "verified_at": "2026-12-10"
+   "verified_at": "2026-12-16"
   },
   {
    "id": "akool-ai-film-challenge",
@@ -85,7 +64,7 @@
    "restriction_type": "age",
    "url": "https://akool.com/aifilmchallenge",
    "image": "./images/aitool-akool-film-challenge.jpg",
-   "verified_at": "2026-12-10"
+   "verified_at": "2026-12-16"
   },
   {
    "id": "showrunner-gossip-goblin",
@@ -106,7 +85,7 @@
    "restriction_type": "paid",
    "url": "https://www.showrunnerstudio.com/gossip-goblin",
    "image": "./images/aitool-showrunner-goblin.jpg",
-   "verified_at": "2026-12-15"
+   "verified_at": "2026-12-16"
   },
   {
    "id": "chroma-awards-s2",
@@ -127,7 +106,7 @@
    "restriction_type": "none",
    "url": "https://www.chromaawards.com/",
    "image": "./images/aitool-chroma-awards.png",
-   "verified_at": "2026-12-10"
+   "verified_at": "2026-12-16"
   },
   {
    "id": "meshy-z-axis-awards",
@@ -148,7 +127,7 @@
    "restriction_type": "age",
    "url": "https://www.meshy.ai/z-axis-awards",
    "image": "./images/aitool-meshy-zaxis.jpg",
-   "verified_at": "2026-12-10"
+   "verified_at": "2026-12-16"
   },
   {
    "id": "runway-aif-2027",
@@ -169,7 +148,7 @@
    "restriction_type": "age",
    "url": "https://aif.runway.com/",
    "image": "./images/contest-runway-aif-2027.png",
-   "verified_at": "2026-12-10"
+   "verified_at": "2026-12-16"
   },
   {
    "id": "az8-kling-unexpected-gift-2026",
@@ -190,7 +169,7 @@
    "restriction_type": null,
    "url": "https://az8.art/event/unexpected-gift",
    "image": "./images/aitool-az8-unexpected-gift.jpg",
-   "verified_at": "2026-12-13"
+   "verified_at": "2026-12-16"
   },
   {
    "id": "magnific-kling-santa-auditions-2026",
@@ -211,7 +190,7 @@
    "restriction_type": "age",
    "url": "https://www.magnific.com/santa-auditions",
    "image": null,
-   "verified_at": "2026-12-13"
+   "verified_at": "2026-12-16"
   }
  ]
 }
