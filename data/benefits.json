@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-16T07:00:00+09:00",
- "updated_label": "2026-12-16",
- "note": "청년·직장인·주거·교통·세금 지원금과 AI 무료 크레딧·무료 이용권을 함께 모았습니다. 모든 항목은 공식 페이지에서 조건을 확인했고 개인정보는 넣지 않았습니다. 2026-12-16 기준 마감이 지난 항목은 없었고(12/31 마감 5건·상시 유지), 공식 페이지에서 확인한 무료 API 2건(Vaaya 하루 20만 토큰·ScaleDown 5,000만 토큰)을 새로 넣었습니다.",
+ "updated": "2026-12-17T07:00:00+09:00",
+ "updated_label": "2026-12-17",
+ "note": "청년·직장인·주거·교통·세금 지원금과 AI 무료 크레딧·무료 이용권을 함께 모았습니다. 모든 항목은 공식 페이지에서 조건을 확인했고 개인정보는 넣지 않았습니다. 2026-12-17 기준 마감이 지난 항목은 없었고(12/31 마감 5건·상시 유지), 공식 페이지에서 확인한 무료 API 2건 — Isaacus $100 무료 크레딧과 Gradium 월 20,000 크레딧 음성 API — 을 새로 넣었습니다.",
  "benefits": [
   {
    "id": "benefit-vaaya-free-llm",
@@ -895,6 +895,40 @@
    "url": "https://vercel.com/docs/ai-gateway/pricing",
    "image": "./images/benefit-vercel-ai-gateway.png",
    "verified_at": "2026-12-12"
+  },
+  {
+   "id": "benefit-isaacus-free-credits",
+   "brand": "Isaacus",
+   "channel": "공식 요금 페이지",
+   "title": "$100 무료 크레딧 · 법률 AI API",
+   "benefit_category": "ai",
+   "deadline": "상시",
+   "start": null,
+   "credit": true,
+   "summary": "법률 문서 검색·분류·답변 추출에 특화된 Isaacus의 API예요. 새 계정에 결제수단을 등록하면 100달러 크레딧을 바로 주고 2개월 안에 쓸 수 있어요. 가장 비싼 모델로도 1억 토큰 분량이에요.",
+   "conditions": "서비스 Isaacus API (법률 AI — Kanon 2.5 Embedder·Kanon 2 Reranker·Universal Classifier·Answer Extractor·Enricher) / 제공 Isaacus / 무료 범위 신규 사용자 $100 크레딧 — 결제수단 등록 즉시 지급, 2개월 내 사용 / 요금 모델별 100만 토큰당 $0.35~$3.50 / 스타트업 프로그램 별도 최대 $5,000 크레딧 / 유의 무료 크레딧 받으려면 카드 등록 필요",
+   "restriction": "누구나 (신규 사용자·결제수단 등록)",
+   "restriction_type": "signup",
+   "url": "https://isaacus.com/pricing",
+   "image": null,
+   "verified_at": "2026-12-17"
+  },
+  {
+   "id": "gradium-free-tts",
+   "brand": "Gradium",
+   "channel": "공식 요금 페이지",
+   "title": "월 20,000 크레딧 무료 · 음성 API",
+   "benefit_category": "ai",
+   "deadline": "상시",
+   "start": null,
+   "credit": true,
+   "summary": "텍스트 음성 변환(TTS)과 음성 인식(STT), 보이스 디자인을 한 API로 쓰는 Gradium의 무료 플랜이에요. 카드 없이 가입하면 매달 2만 크레딧을 주고, TTS로 약 20,000자(오디오 0.4시간)·STT로 약 2.8시간을 쓸 수 있어요.",
+   "conditions": "서비스 Gradium Voice AI API (Text-to-Speech·Speech-to-Text·Voice Design) / 제공 Gradium / 무료 범위 Free 플랜 월 20,000 크레딧 — TTS 1크레딧/문자(약 20,000자, 0.4시간), STT 2크레딧/초(약 2.8시간), STT 번역 3크레딧/초 / 조건 이메일 가입, 카드 불필요 / 제한 무료 플랜은 상업적 사용 불가, 커스텀 보이스 3개 / 크레딧은 월 단위 이월 안 됨, 초과 시 정지(무료 플랜 추가 과금 없음) / 유료 플랜 XS $8/월부터",
+   "restriction": "누구나 (이메일 가입)",
+   "restriction_type": "signup",
+   "url": "https://gradium.ai/pricing",
+   "image": null,
+   "verified_at": "2026-12-17"
   }
  ]
 }
