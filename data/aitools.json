@@ -1,8 +1,29 @@
 {
- "updated": "2026-12-17T07:00:00+09:00",
- "updated_label": "2026-12-17",
- "note": "AI 툴·플랫폼이 직접 여는 공식 콘테스트만 수록했습니다. 2026-12-17에 공식 페이지를 확인해 마감이 지난 Higgsfield Arena Prompt Battle(한국시간 12.17 05:00 종료)을 빼고, 새로 Higgsfield RUN:TIME Sakuga(12.15~12.19 23:00 UTC, 총 $200,000)와 PicLumen × HappyWan Creator Challenge(12.15~2027.1.14, $2,250+크레딧)를 더했습니다. 나머지 8건(Kling Holiday Sparks #11·AKOOL·AZ8×Kling·Magnific×Kling·Chroma Awards S2·Meshy Z-Axis·Showrunner Gossip Goblin·Runway AIFF 2027)은 접수 중인 상태를 유지했습니다.",
+ "updated": "2026-12-18T07:00:00+09:00",
+ "updated_label": "2026-12-18",
+ "note": "AI 툴·플랫폼이 직접 여는 공식 콘테스트만 수록했습니다. 2026-12-18에 공식 페이지를 확인해 마감된 항목은 없었고(한국시간 12.20 08:00 RUN:TIME Sakuga는 접수 중), 새로 Higgsfield WCC Special: Zephyr(12.16~12.30 17:00 UTC, 한국시간 12.31 02:00, 총 50만 크레딧)를 더했습니다. 나머지 10건은 접수 중인 상태를 유지했습니다.",
  "aitools": [
+  {
+   "id": "higgsfield-wcc-special-zephyr",
+   "brand": "Higgsfield",
+   "channel": "공식 콘테스트 페이지 제출",
+   "platform": "higgsfield",
+   "title": "크레딧 50만 · Zephyr 단편 챌린지",
+   "event_name": "WCC Special: Zephyr",
+   "value_note": "총 500,000 크레딧 — 1위 150,000 · 2위 100,000 · 3위 70,000 · 우수작 5명 각 30,000 · 스타일 챔피언 30,000",
+   "prize_note": "총 500,000 Higgsfield 크레딧 — 1위 150,000 · 2위 100,000 · 3위 70,000 · Honorable Mention 5명 각 30,000 · Style Champion 30,000 (크레딧 유효 90일, 현금 가치 없음)",
+   "field": "video",
+   "global": true,
+   "start": "2026-12-16",
+   "deadline": "2026-12-30",
+   "summary": "Higgsfield의 오픈소스 시리즈 Zephyr 세계관에서 공식 캐릭터를 중심으로 60~180초 영상을 만드는 주간 챌린지예요. Higgsfield Cinema Studio로 생성하면 되고, 1위 15만 크레딧 등 총 50만 크레딧을 줘요.",
+   "conditions": "이벤트명 WCC Special: Zephyr / 주최 Higgsfield / 기간 2026.12.16. 17:00 UTC~12.30. 17:00 UTC (한국시간 12.31(목) 02:00 마감) / 심사 12.28~30, 발표 12.30 / 자격 만 18세 이상 전 세계(무료·유료 계정 모두 가능) / 주제 Zephyr 세계관, 공식 Zephyr 캐릭터 최소 1명 포함, 자체 스토리와 샷(에피소드 영상 사용 불가) / 규격 60~180초(타이틀·크레딧 포함), 가로 16:9 또는 21:9, 브리프 공개 후 Higgsfield Cinema Studio로 생성한 AI 샷, 음성·음악은 모든 AI 도구 허용 / 시상 1위 15만·2위 10만·3위 7만 크레딧, 우수작 5명 각 3만, Style Champion 3만 / 참가비 없음",
+   "restriction": "만 18세 이상 (무료·유료 계정 모두 가능)",
+   "restriction_type": "age",
+   "url": "https://higgsfield.ai/contests/wcc-special-zephyr",
+   "image": "./images/aitool-higgsfield-wcc-zephyr.png",
+   "verified_at": "2026-12-18"
+  },
   {
    "id": "kling-holiday-sparks-11",
    "brand": "Kling AI",
