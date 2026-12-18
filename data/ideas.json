@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-18T07:00:00+09:00",
- "updated_label": "2026-12-18",
- "note": "AI 여부와 무관하게 기획·정책제안·네이밍·슬로건·창업 아이디어 공모전을 모았습니다. 개발·코딩·해커톤은 뺐고, 모든 항목은 주최 공식 공고를 열어 마감·상금·참여 대상을 확인했습니다. 2026-12-18 기준 마감이 지난 제60회 단종문화제 슬로건 공모(12.17)를 정리하고, 새로 양동시장 브랜드슬로건 공모전(12.16~12.21, 최우수 온누리상품권 5만원)을 더했습니다.",
+ "updated": "2026-12-19T07:00:00+09:00",
+ "updated_label": "2026-12-19",
+ "note": "AI 여부와 무관하게 기획·정책제안·네이밍·슬로건·창업 아이디어 공모전을 모았습니다. 개발·코딩·해커톤은 뺐고, 모든 항목은 주최 공식 공고를 열어 마감·상금·참여 대상을 확인했습니다. 2026-12-19 기준 마감이 지난 2건(제주중앙여중 새 교명·공유숙박 아이디어)을 정리하고, 새로 제주시교육지원청 2028년 신설 초등학교 교명 공모(11.30~12.30, 상품권 50만원 이내)를 더했습니다.",
  "ideas": [
   {
    "id": "yangdong-market-slogan",
@@ -38,42 +38,6 @@
    "url": "https://www.namhae.go.kr/modules/saeol/gosi.do?amode=_view&not_ancmt_mgt_no=37479&pageCd=SM010110000&siteGubun=socialm&scd=01",
    "image": null,
    "verified_at": "2026-12-16"
-  },
-  {
-   "id": "jeju-jag-school-name-2026",
-   "brand": "제주중앙여자중학교",
-   "channel": "구글폼 접수",
-   "title": "총상금 105만원 · 2028 남녀공학 전환 새 교명",
-   "event_name": "2028 남녀공학 중학교 전환에 따른 제주중앙여자중학교 학교 이름 공모",
-   "prize_note": "최우수 1명·우수 2명·장려 3명, 총상금 105만원",
-   "category": "naming",
-   "deadline": "2026-12-18",
-   "start": "2026-12-04",
-   "summary": "제주중앙여자중학교가 2028학년도 남녀공학 전환을 앞두고 새 학교 이름을 공모해요. 제주의 정체성과 학교의 비전을 담은 이름을 한 줄로 내면 되고, 표현성·상징성·대중성·간결성으로 심사해 6명에게 총 105만원을 줘요.",
-   "conditions": "공모명 2028 남녀공학 중학교 전환에 따른 제주중앙여자중학교 학교 이름 공모 / 주최 제주중앙여자중학교 / 기간 2026.12.4.~12.18. / 대상 제한 없음(학생·학부모·졸업생·지역주민 누구나) / 심사 표현성·상징성·대중성·간결성 / 시상 최우수 1명·우수 2명·장려 3명 총 105만원 / 발표 2027.1.11. 이후 개별 통지 / 참여 구글폼(forms.gle/j5qktoYatsC8pWcp7) 접수",
-   "restriction": "누구나",
-   "restriction_type": null,
-   "url": "https://school.jje.go.kr/jag/na/ntt/selectNttInfo.do?mi=106988&nttSn=40785149",
-   "image": "./images/idea-jeju-jag-school-name.jpg",
-   "verified_at": "2026-12-07"
-  },
-  {
-   "id": "tosok-sharing-accommodation-idea",
-   "brand": "한국관광학회",
-   "channel": "이메일 접수",
-   "title": "총 440만원 · 공유숙박 지역관광 아이디어",
-   "event_name": "제3회 공유숙박을 활용한 지역관광 활성화 방안 공모전",
-   "prize_note": "대상 1팀 150만원 · 금상 1팀 100만원 · 은상 2팀 각 50만원 · 장려상 3팀 각 30만원",
-   "category": "plan",
-   "deadline": "2026-12-18",
-   "start": "2026-11-19",
-   "summary": "공유숙박을 지역 상점·문화관광 자원·주민 체험과 엮어 관광객 체류를 늘리는 아이디어를 모아요. A4 5쪽 제안서 한 편이면 되고, 대상 150만원까지 총 440만원을 줘요.",
-   "conditions": "공모명 제3회 공유숙박을 활용한 지역관광 활성화 방안 공모전 / 주최 (사)한국관광학회 / 기간 2026.11.19~12.18 / 자격 전국 대학생·대학원생(개인 또는 팀) / 제출 참가신청서·제안서 각 1부, A4 5쪽 이내, HWP/HWPX / 접수 tosok2026@gmail.com / 시상 대상 150만·금상 100만·은상 2팀 각 50만·장려 3팀 각 30만 / 발표 2026.12.23, 본선 PPT 발표 12.28",
-   "restriction": "전국 대학생·대학원생",
-   "restriction_type": "target",
-   "url": "https://www.tosok.org/index.php?bo_idx=4&hCode=BOARD&idx=7334&page=view",
-   "image": "./images/idea-tosok-sharing-accommodation.jpg",
-   "verified_at": "2026-12-03"
   },
   {
    "id": "korea-srilanka-logo-2026",
@@ -308,6 +272,24 @@
    "url": "http://www.bokgwon.go.kr/civil/contestInfo.jsp",
    "image": "./images/idea-bokgwon-fund-idea.jpg",
    "verified_at": "2026-11-25"
+  },
+  {
+   "id": "jeju-new-elementary-name-2026",
+   "brand": "제주시교육지원청",
+   "channel": "이메일·우편·방문·온라인(유레카)",
+   "title": "상품권 50만원 이내 · 2028년 신설 초등학교 교명",
+   "event_name": "2028년 신설 공립 초등학교 교명 제안 공모",
+   "prize_note": "상품권 50만원 이내 (일정·다수 제안자 여부에 따라 변경·배분될 수 있음)",
+   "category": "naming",
+   "deadline": "2026-12-30",
+   "start": "2026-11-30",
+   "summary": "2028년 3월 제주시 오라이동에 문을 여는 신설 공립 초등학교의 이름을 제주도민에게서 공모해요. 1인 1건까지 제안할 수 있고, 제안 사유를 꼭 적어야 하며, 상품권 50만원 이내를 시상해요.",
+   "conditions": "공모명 2028년 신설 공립 초등학교 교명 제안 공모 / 주최 제주시교육지원청 / 기간 ~2026.12.30.(수) / 자격 제주도민 누구나, 1인 1건 / 대상 제주시 오라이동 79번지 일원 신설 초등학교(2028.3.1. 개교 예정, 12학급 195명) / 제출 교명 제안서 — 이메일 jejusi@korea.kr, 우편·방문(제주시교육지원청 행정지원과), 온라인 ksurv.kr/akM3PTw6Ozk / 제안 사유 필수, 기존 학교명 중복 지양 / 심사 적합성·적정성·참신성·용이성 / 시상 상품권 50만원 이내 / 발표 2027.1월 중 누리집 게시 / 문의 064-754-1371~3",
+   "restriction": "제주도민 누구나",
+   "restriction_type": "target",
+   "url": "https://www.jje.go.kr/jjse/board/view.jje?boardId=BBS_0000388&dataSid=1487409&menuCd=DOM_000001503001000000",
+   "image": null,
+   "verified_at": "2026-12-19"
   }
  ]
 }
