@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-19T07:00:00+09:00",
- "updated_label": "2026-12-19",
- "note": "청년·직장인·주거·교통·세금 지원금과 AI 무료 크레딧·무료 이용권을 함께 모았습니다. 모든 항목은 공식 페이지에서 조건을 확인했고 개인정보는 넣지 않았습니다. 2026-12-19 기준 마감이 지난 항목은 없었고(12/31 마감 5건·상시 유지), 공식 페이지에서 새로 확인된 무료 AI 크레딧·이용권은 없었습니다.",
+ "updated": "2026-12-20T07:00:00+09:00",
+ "updated_label": "2026-12-20",
+ "note": "청년·직장인·주거·교통·세금 지원금과 AI 무료 크레딧·무료 이용권을 함께 모았습니다. 모든 항목은 공식 페이지에서 조건을 확인했고 개인정보는 넣지 않았습니다. 2026-12-20 기준 마감이 지난 항목은 없었고(12/31 마감 5건·상시 유지), 공식 페이지에서 새로 확인된 무료 AI 크레딧 1건(Voicegain 가입 시 $50 음성인식 API 크레딧, 카드 불필요)을 더했습니다.",
  "benefits": [
   {
    "id": "benefit-vaaya-free-llm",
@@ -929,6 +929,23 @@
    "url": "https://gradium.ai/pricing",
    "image": null,
    "verified_at": "2026-12-17"
+  },
+  {
+   "id": "voicegain-free-credit",
+   "brand": "Voicegain",
+   "channel": "가입 시 자동 지급",
+   "title": "$50 크레딧 · 음성인식 API",
+   "benefit_category": "ai",
+   "deadline": "상시",
+   "start": "2026-12-06",
+   "credit": true,
+   "summary": "음성인식(STT)·전화봇·음성분석 API인 Voicegain에 가입하면 50달러 크레딧을 바로 줘요. 신용카드 등록이 필요 없고, 배치·실시간 음성인식과 음성 분석에 쓸 수 있어요.",
+   "conditions": "서비스 Voicegain Speech-to-Text·Telephony Bot·Speech Analytics·MRCP ASR / 제공 Voicegain / 무료 범위 가입 시 $50 크레딧 — 신용카드 불필요, 데모 통화 불필요 / 사용처 배치·스트리밍 음성인식, 화자 분리·PII 마스킹·커스텀 어휘, 음성 분석 / 지역 제한 없음(이메일 가입) / voicegain.ai에서 무료 계정 생성",
+   "restriction": "누구나 (이메일 가입)",
+   "restriction_type": null,
+   "url": "https://voicegain.ai/",
+   "image": "./images/benefit-voicegain-free-credit.png",
+   "verified_at": "2026-12-20"
   }
  ]
 }
