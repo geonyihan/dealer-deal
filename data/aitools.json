@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-20T07:00:00+09:00",
- "updated_label": "2026-12-20",
- "note": "AI 툴·플랫폼이 직접 여는 공식 콘테스트만 수록했습니다. 2026-12-20에 공식 페이지를 확인해 마감된 1건(Higgsfield RUN:TIME Sakuga, 한국시간 12.20 08:00 마감)을 정리하고, Kling AI에서 새로 연 Kling 4.5 Preview Animation Challenge(한국시간 12.31 00:59 마감, 총 $47,000)·Action Film Challenge(한국시간 12.29 00:59 마감, 총 $25,000) 2건을 더했습니다.",
+ "updated": "2026-12-21T07:00:00+09:00",
+ "updated_label": "2026-12-21",
+ "note": "AI 툴·플랫폼이 직접 여는 공식 콘테스트만 수록했습니다. 2026-12-21에 공식 페이지를 확인해 마감된 1건(AKOOL AI Film Challenge, 한국시간 12.20 마감)을 정리했습니다. Kling AI의 두 4.5 Preview 챌린지와 Holiday Sparks #11, Higgsfield WCC Zephyr·Chroma Awards S2·Meshy·Runway·Showrunner 등은 접수 중이어서 유지했고, 새로 열린 다른 공식 대회는 확인되지 않았습니다.",
  "aitools": [
   {
    "id": "higgsfield-wcc-special-zephyr",
@@ -43,27 +43,6 @@
    "restriction_type": "account",
    "url": "https://kling.ai/app/activity-zone?id=956680023019237402",
    "image": "./images/aitool-kling-holiday-sparks.jpg",
-   "verified_at": "2026-12-16"
-  },
-  {
-   "id": "akool-ai-film-challenge",
-   "brand": "AKOOL",
-   "channel": "온라인 · SNS 게시 후 폼 제출",
-   "platform": "akool",
-   "title": "총 $500,000 · AI 영화 3개 부문",
-   "event_name": "AKOOL AI Film Challenge",
-   "value_note": "대상 $50,000 · 2위 $25,000 · 3위 $15,000 · 파이널리스트 10명 각 $2,500",
-   "prize_note": "총 $500,000 크리에이터 리워드 — 대상 $50,000 · 2위 $25,000 · 3위 $15,000 · 파이널리스트 10명 각 $2,500 · 적격 출품마다 $100(유료 계정 한정)",
-   "field": "video",
-   "global": true,
-   "start": "2026-09-15",
-   "deadline": "2026-12-20",
-   "summary": "'존재하지 않는 영화의 예고편', 'AI 단편영화', 'AI라서 가능한 것' 세 부문으로 여는 AKOOL 공식 영화 대회예요. AKOOL을 실제로 쓴 흔적이 있어야 하고, 심사는 이야기 30%·독창성 20%·연출 20%·AKOOL 활용 15%·보고 싶은 정도 15%로 봐요.",
-   "conditions": "대회명 AKOOL AI Film Challenge / 주최 AKOOL / 접수 2026.9.15 ~ 12.20(일) (현지 마감 시각 공지 없음) / 발표 2027.1.15 / 자격 만 18세 이상 AKOOL 계정 보유, 금지 지역 제외 / 부문 ① Coming Never — 없는 영화의 30~90초 예고편 ② AI Short Film — 완결된 단편 ③ Impossible — AI라서 가능한 것 / 규격 AKOOL을 최종 결과물에 의미 있게 사용(다른 툴 병행 가능), 영상 상단에 AKOOL 로고 노출, YouTube·TikTok·Instagram에 공개 게시 + #AKOOLClash #AKOOLFilmChallenge #AIVideo #AIFilm 태그, @AKOOL 태그 / 제출 폼에 작품과 AKOOL 사용법 작성 / 시상 대상 $50,000, 2위 $25,000, 3위 $15,000, 파이널리스트 10명 각 $2,500, 적격 출품마다 $100 크리에이터 리워드(유료 Premium 계정 한정, 프로그램 한도 내), 1인 1차 상 / 참가비 없음",
-   "restriction": "만 18세 이상 전 세계 누구나 (AKOOL 계정 필요 · 금지 지역 제외)",
-   "restriction_type": "age",
-   "url": "https://akool.com/aifilmchallenge",
-   "image": "./images/aitool-akool-film-challenge.jpg",
    "verified_at": "2026-12-16"
   },
   {
