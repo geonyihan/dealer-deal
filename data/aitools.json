@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-21T07:00:00+09:00",
- "updated_label": "2026-12-21",
- "note": "AI 툴·플랫폼이 직접 여는 공식 콘테스트만 수록했습니다. 2026-12-21에 공식 페이지를 확인해 마감된 1건(AKOOL AI Film Challenge, 한국시간 12.20 마감)을 정리했습니다. Kling AI의 두 4.5 Preview 챌린지와 Holiday Sparks #11, Higgsfield WCC Zephyr·Chroma Awards S2·Meshy·Runway·Showrunner 등은 접수 중이어서 유지했고, 새로 열린 다른 공식 대회는 확인되지 않았습니다.",
+ "updated": "2026-12-22T07:00:00+09:00",
+ "updated_label": "2026-12-22",
+ "note": "AI 툴·플랫폼이 직접 여는 공식 콘테스트만 수록했습니다. 2026-12-22에 공식 페이지를 확인해 마감된 항목은 없었고, Higgsfield는 WCC Special: Zephyr(12/28까지), Kling AI는 4.5 Preview 애니메이션(12/30)·액션 필름(12/28)·Holiday Sparks #11, 그 밖에 Chroma Awards S2·Meshy·Runway·Showrunner 등 접수 중인 대회를 그대로 유지했습니다. 새로 열린 다른 공식 대회는 확인되지 않았습니다.",
  "aitools": [
   {
    "id": "higgsfield-wcc-special-zephyr",
