@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-22T07:00:00+09:00",
- "updated_label": "2026-12-22",
- "note": "AI 툴·플랫폼이 직접 여는 공식 콘테스트만 수록했습니다. 2026-12-22에 공식 페이지를 확인해 마감된 항목은 없었고, Higgsfield는 WCC Special: Zephyr(12/28까지), Kling AI는 4.5 Preview 애니메이션(12/30)·액션 필름(12/28)·Holiday Sparks #11, 그 밖에 Chroma Awards S2·Meshy·Runway·Showrunner 등 접수 중인 대회를 그대로 유지했습니다. 새로 열린 다른 공식 대회는 확인되지 않았습니다.",
+ "updated": "2026-12-23T07:00:00+09:00",
+ "updated_label": "2026-12-23",
+ "note": "AI 툴·플랫폼이 직접 여는 공식 콘테스트만 수록했습니다. 2026-12-23에 Higgsfield·Kling AI·Runway·Chroma Awards·Meshy 공식 페이지를 확인해 마감된 항목은 없었고(오늘 마감 AZ8×Kling은 12/23까지 접수), Higgsfield WCC Special: Zephyr(12/28까지), Kling AI 4.5 애니메이션(12/30)·액션 필름(12/28)·Holiday Sparks #11, Chroma Awards S2·Meshy·Runway·Showrunner 등 접수 중인 대회를 그대로 유지했습니다. 새로 열린 다른 공식 대회는 확인되지 않았습니다.",
  "aitools": [
   {
    "id": "higgsfield-wcc-special-zephyr",
