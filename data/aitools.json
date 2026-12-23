@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-23T07:00:00+09:00",
- "updated_label": "2026-12-23",
- "note": "AI 툴·플랫폼이 직접 여는 공식 콘테스트만 수록했습니다. 2026-12-23에 Higgsfield·Kling AI·Runway·Chroma Awards·Meshy 공식 페이지를 확인해 마감된 항목은 없었고(오늘 마감 AZ8×Kling은 12/23까지 접수), Higgsfield WCC Special: Zephyr(12/28까지), Kling AI 4.5 애니메이션(12/30)·액션 필름(12/28)·Holiday Sparks #11, Chroma Awards S2·Meshy·Runway·Showrunner 등 접수 중인 대회를 그대로 유지했습니다. 새로 열린 다른 공식 대회는 확인되지 않았습니다.",
+ "updated": "2026-12-24T07:00:00+09:00",
+ "updated_label": "2026-12-24",
+ "note": "AI 툴·플랫폼이 직접 여는 공식 콘테스트만 수록했습니다. 2026-12-24에 Higgsfield·Kling AI·Runway·Chroma Awards·Meshy 공식 페이지를 확인해 마감이 지난 1건(AZ8×Kling 12/23 마감)을 정리했고, Higgsfield WCC Special: Zephyr·Kling AI 4.5 액션 필름·애니메이션·Holiday Sparks #11·Chroma Awards S2·Meshy Z-Axis·Runway AI Festival·Showrunner 등 접수 중인 대회를 그대로 유지했습니다. 새로 열린 공식 대회는 확인되지 않았습니다.",
  "aitools": [
   {
    "id": "higgsfield-wcc-special-zephyr",
@@ -127,27 +127,6 @@
    "restriction_type": "age",
    "url": "https://aif.runway.com/",
    "image": "./images/contest-runway-aif-2027.png",
-   "verified_at": "2026-12-16"
-  },
-  {
-   "id": "az8-kling-unexpected-gift-2026",
-   "brand": "AZ8 × Kling",
-   "channel": "AZ8 커뮤니티 제출 · SNS 공개",
-   "platform": "kling",
-   "title": "총 $5,000 · 30초~3분 AI 단편",
-   "event_name": "The Unexpected Gift | AZ8 × Kling Christmas Special",
-   "value_note": "$2,000 1명 · $1,000 3명 (총 $5,000 현금) + Kling 전용 크레딧 100만",
-   "prize_note": "현금 총 $5,000 — 1위 $2,000 · 2위~4위 각 $1,000 · 수상작은 AZ8·파트너 채널에 소개. 참가자에게는 제작 지원 크레딧 별도(선착, 12.10 신청 마감)",
-   "field": "video",
-   "global": true,
-   "start": "2026-12-03",
-   "deadline": "2026-12-23",
-   "summary": "'예상치 못한 선물'을 주제로 30초 이상 AI 단편을 만드는 AZ8·Kling 크리스마스 공모전이에요. 모든 장면을 AZ8에서 Kling으로 생성하고 공개 캔버스를 유지해야 하며, 영문 자막이 필요해요. 크레딧 지원 신청은 끝났지만 크레딧 없이도 출품할 수 있어요.",
-   "conditions": "대회명 The Unexpected Gift (AZ8 × Kling Christmas Special) / 주최 AZ8 · Kling / 접수 2026.12.3(목)~12.22(화) 23:59 UTC (한국시간 12.23(수) 08:59 마감) / 등록·무료 크레딧 신청 12.10 23:59 UTC 마감, 크레딧 없이도 출품 가능 / 자격 AZ8 계정 보유자, 1인 1계정 / 주제 '예상치 못한 선물' — 장르·화풍·크리스마스 배경 여부 자유 / 규격 30초 이상(1~3분 권장), 모든 AI 영상 생성은 AZ8에서 공개 제작 캔버스로, Kling 필수 사용(다른 AZ8 모델 병행 가능), 편집·색보정·음악·보이스오버는 외부 도구 가능, 영문 자막 필수, 공식 워터마크 삽입 / 제출 작품·캔버스·SNS 게시물을 발표까지 공개 유지, #AZ8 #TheUnexpectedGift 태그와 @AZ8_official 표기 후 AZ8 커뮤니티 'The Unexpected Gift Campaign'에 제출 / 심사 창의성 35%·스토리텔링 30%·비주얼 25%·완성도 10% / 발표 12.25, 상금은 발표 후 7영업일 내 지급 / 참가비 없음",
-   "restriction": "전 세계 누구나 (AZ8 계정 필요)",
-   "restriction_type": null,
-   "url": "https://az8.art/event/unexpected-gift",
-   "image": "./images/aitool-az8-unexpected-gift.jpg",
    "verified_at": "2026-12-16"
   },
   {

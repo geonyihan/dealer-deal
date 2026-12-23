@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-23T07:00:00+09:00",
- "updated_label": "2026-12-23",
- "note": "2026-12-23 기준 접수 중인 AI 창작 공모전만 수록했습니다. 개발·코딩 경진대회는 넣지 않고 음악·영상·그림(디자인)·아이디어 네 축으로만 정리했어요. 마감이 지난 1건(커뮤니버시티 AI 공모전, 12/22 마감)을 정리하고, 새로 두 건 — 2026 부산형 앵커 대학생 AI 홍보 콘텐츠 공모전(2027.1.15 17:00, 총 840만원, 부산 지역 대학생)과 SCENE BL·로맨스판타지 숏드라마 공모전(2027.1.31, 총 90만원, AI·실사 가능) — 을 공식 공고에서 확인해 더했습니다.",
+ "updated": "2026-12-24T07:00:00+09:00",
+ "updated_label": "2026-12-24",
+ "note": "2026-12-24 기준 접수 중인 AI 창작 공모전만 수록했습니다. 개발·코딩 경진대회는 넣지 않고 음악·영상·그림(디자인)·아이디어 네 축으로만 정리했어요. 마감이 지난 2건(부산 미래 직업 AI 영상·홈오브뮤직 크리스마스 AI 송, 12/23 마감)을 정리했습니다. 새로 확인된 공식 AI 공모전은 없었고(서울국제AI광고영상제 SIADAFF는 작품당 출품료 49,900원~99,000원으로 제외), 기존 36건을 유지했습니다.",
  "contests": [
   {
    "id": "wanggeon-curry-ai-shortform",
@@ -59,25 +59,6 @@
    "url": "https://tcs-asia.org/ko/board/upcoming_view.php?idx=165",
    "image": null,
    "verified_at": "2026-12-15"
-  },
-  {
-   "id": "busan-bife-ai-video-2026",
-   "brand": "부산과학기술대학교 · KNN",
-   "channel": "구글폼 접수",
-   "title": "총 210만원 · 부산 미래 직업 AI 영상",
-   "event_name": "2026 부산 미래 직업·평생교육 AI 영상 공모전",
-   "prize_note": "총 210만원 — 1등 100만원 1작품 · 2등 50만원 · 3등 30만원 2작품",
-   "field": "video",
-   "global": false,
-   "deadline": "2026-12-23",
-   "start": "2026-11-09",
-   "summary": "부산의 미래 직업이나 미래의 부산 평생교육을 15~60초 AI 영상으로 표현하는 공모전이에요. 주제 두 가지 중 하나를 고르면 되고, 개인이나 팀으로 1편씩 낼 수 있어요. 1등 100만원 포함 총 210만원을 줍니다.",
-   "conditions": "공모명 2026 부산 미래 직업·평생교육 AI 영상 공모전 / 주최·주관 부산과학기술대학교 ANCHOR 사업단·KNN(운영 위더스콘텐츠) / 접수 2026.11.9(월)~12.23(수) / 자격 부산의 미래 직업과 평생교육에 관심 있는 누구나, 개인 또는 팀(1작품) / 주제 ①부산의 미래 직업 ②미래의 부산 평생교육(B-LiFE) 중 택1 / 규격 생성형 AI 활용 필수, 15~60초 MP4, FHD 이상 권장, 16:9 / 접수 구글폼(bit.ly/4A2mJ2J)에서 참가자 정보와 작품 제출 / 심사 주제 적합성·창의성·메시지 전달력·AI 활용성·완성도 / 시상 1등 100만, 2등 50만, 3등 30만×2 / 발표 2027년 1월 예정 / 문의 070-7731-3044",
-   "restriction": "누구나 (개인·팀)",
-   "restriction_type": null,
-   "url": "https://bit.ly/4A2mJ2J",
-   "image": "./images/contest-busan-bife.jpg",
-   "verified_at": "2026-12-14"
   },
   {
    "id": "aim-christmas-2026",
@@ -568,25 +549,6 @@
    "restriction": "만 18세 이상 개인·팀 (전 세계)",
    "restriction_type": "age",
    "url": "https://amc.hkust.edu.hk/events/call-submissions-1st-hkust-ai-music-festival-pulsant",
-   "image": null,
-   "verified_at": "2026-12-19"
-  },
-  {
-   "id": "homeofmusic-christmas-song-2026",
-   "brand": "HomeOfMusic.ai",
-   "channel": "홈페이지 아티스트 워크스페이스 제출",
-   "title": "총 $875 · 크리스마스 AI 송 콘테스트",
-   "event_name": "HomeOfMusic Christmas Song Contest 2026",
-   "prize_note": "1위 $500 · 2위 $250 · 3위 $125 (동점 시 분배)",
-   "field": "music",
-   "global": true,
-   "deadline": "2026-12-23",
-   "start": "2026-12-08",
-   "summary": "AI 음악 플랫폼 HomeOfMusic이 여는 크리스마스 송 콘테스트예요. 크리스마스 분위기의 오리지널 곡을 올리면 투표 수로 순위를 정해 1~3위에게 총 875달러를 줘요. AI의 도움을 받은 곡도 응모할 수 있어요.",
-   "conditions": "공모명 HomeOfMusic Christmas Song Contest 2026 / 주최 HomeOfMusic.ai / 접수·투표 2026.12.8.~12.23. 23:59 미국 동부시간(한국시간 12.24. 13:59) / 자격 만 18세 이상 전 세계, 1인 최대 2곡 / 규격 크리스마스 분위기의 오리지널 곡(커버 불가), AI 도움 곡 가능(사용 도구·권리·기여도 공개), 커버 이미지 첨부 / 제출 HomeOfMusic.ai 가입 → 아티스트 프로필 → Christmas 장르 곡 업로드·승인 → 'Enter Christmas competition' 등록 / 심사 투표 수, 유료 홍보·투표 구매 실격 / 시상 1위 $500·2위 $250·3위 $125 / 참가비 없음",
-   "restriction": "만 18세 이상 (전 세계)",
-   "restriction_type": "age",
-   "url": "https://homeofmusic.ai/christmas.html",
    "image": null,
    "verified_at": "2026-12-19"
   },

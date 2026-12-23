@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-23T07:00:00+09:00",
- "updated_label": "2026-12-23",
- "note": "청년·직장인·주거·교통·세금 지원금과 AI 무료 크레딧·무료 이용권을 함께 모았습니다. 모든 항목은 공식 페이지에서 조건을 확인했고 개인정보는 넣지 않았습니다. 2026-12-23 기준 마감이 지난 항목은 없었고, 공식 가격 페이지에서 확인한 AI 무료 크레딧 5건(Deepgram $200·AssemblyAI $50·SiliconFlow $1·Munito AI 무료 티어·Context.dev 월 1,000 크레딧)을 새로 더했습니다.",
+ "updated": "2026-12-24T07:00:00+09:00",
+ "updated_label": "2026-12-24",
+ "note": "청년·직장인·주거·교통·세금 지원금과 AI 무료 크레딧·무료 이용권을 함께 모았습니다. 모든 항목은 공식 페이지에서 조건을 확인했고 개인정보는 넣지 않았습니다. 2026-12-24 기준 마감이 지난 항목은 없었고, 공식 가격 페이지에서 확인한 AI 무료 크레딧 4건(Sarvam AI ₹100·Mixedbread $5·Cerebellum Cloud $5·Entrim $10)을 새로 더했습니다.",
  "benefits": [
   {
    "id": "benefit-vaaya-free-llm",
@@ -1099,6 +1099,74 @@
    "url": "https://www.context.dev/pricing",
    "image": null,
    "verified_at": "2026-12-23"
+  },
+  {
+   "id": "benefit-sarvam-free-credits",
+   "brand": "Sarvam AI",
+   "channel": "공식 가격 페이지",
+   "title": "₹100 무료 크레딧 · 음성·번역·LLM API",
+   "benefit_category": "ai",
+   "deadline": "상시",
+   "start": null,
+   "credit": true,
+   "summary": "Sarvam AI가 신규 가입 계정에 ₹100 상당 무료 API 크레딧을 줘요. 음성인식·음성합성·번역·LLM API를 한 잔액에서 쓸 수 있고 크레딧에 만료 기한이 없어요.",
+   "conditions": "서비스 Sarvam API(TTS·STT·LLM·번역) / 제공 Sarvam AI / 무료 범위 신규 가입 시 ₹100 무료 크레딧 / 조건 신규 계정 / 참고 크레딧 소진 후 충전 사용",
+   "restriction": "누구나 (신규 계정)",
+   "restriction_type": "signup",
+   "url": "https://www.sarvam.ai/api-pricing",
+   "image": null,
+   "verified_at": "2026-12-24"
+  },
+  {
+   "id": "benefit-mixedbread-credit",
+   "brand": "Mixedbread",
+   "channel": "공식 가격 페이지",
+   "title": "$5 일회성 크레딧 · 임베딩·검색 API",
+   "benefit_category": "ai",
+   "deadline": "상시",
+   "start": null,
+   "credit": true,
+   "summary": "Mixedbread가 무료 Starter 플랜에서 $5 일회성 크레딧을 줘요. 임베딩·검색 API를 카드 없이 써 볼 수 있고, 워크스페이스 3명·스토어 3개까지 무료예요.",
+   "conditions": "서비스 Mixedbread 임베딩·검색 API / 제공 Mixedbread / 무료 범위 Starter Free 플랜 $5 일회성 크레딧, 분당 100회 쿼리·6,000회 업로드 / 조건 카드 불필요 / 참고 크레딧 소진 후 사용량 과금",
+   "restriction": "누구나 (신규 계정, 카드 불필요)",
+   "restriction_type": "signup",
+   "url": "https://www.mixedbread.com/pricing",
+   "image": null,
+   "verified_at": "2026-12-24"
+  },
+  {
+   "id": "benefit-cerebellum-credit",
+   "brand": "Cerebellum Cloud",
+   "channel": "공식 가격 페이지",
+   "title": "$5 무료 크레딧 · 커스텀 모델 추론",
+   "benefit_category": "ai",
+   "deadline": "상시",
+   "start": null,
+   "credit": true,
+   "summary": "Cerebellum Cloud가 시작 시 $5 무료 크레딧을 줘요. Hugging Face 등의 가중치를 올려 OpenAI 호환 API로 부르는 모델 추론 서비스이고, 무료 플랜에서는 모델 1개를 돌릴 수 있어요.",
+   "conditions": "서비스 Cerebellum Cloud 모델 추론 API / 제공 Cerebellum Labs / 무료 범위 $5 무료 크레딧, 만료 없음 / 조건 신규 계정(무료 플랜은 모델 1개, 20 req/min) / 참고 모델 크기별 토큰 과금",
+   "restriction": "누구나 (신규 계정)",
+   "restriction_type": "signup",
+   "url": "https://www.cerebellumlabs.ai/",
+   "image": null,
+   "verified_at": "2026-12-24"
+  },
+  {
+   "id": "benefit-entrim-credit",
+   "brand": "Entrim",
+   "channel": "공식 가격 페이지",
+   "title": "$10 무료 크레딧 · 오픈소스 LLM API",
+   "benefit_category": "ai",
+   "deadline": "상시",
+   "start": null,
+   "credit": true,
+   "summary": "Entrim이 신규 사용자에게 $10 무료 크레딧을 줘요. GLM·DeepSeek 등 오픈소스 모델을 OpenAI 호환 API로 부를 수 있고, API 키를 만들어 base URL만 바꾸면 바로 써요.",
+   "conditions": "서비스 Entrim 서버리스 LLM 추론 API / 제공 Entrim / 무료 범위 신규 사용자 $10 무료 크레딧 / 조건 신규 계정 / 참고 사용량 기반 과금",
+   "restriction": "누구나 (신규 계정)",
+   "restriction_type": "signup",
+   "url": "https://entrim.ai/pricing",
+   "image": null,
+   "verified_at": "2026-12-24"
   }
  ]
 }
