@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-25T07:00:00+09:00",
- "updated_label": "2026-12-25",
- "note": "청년·직장인·주거·교통·세금 지원금과 AI 무료 크레딧·무료 이용권을 함께 모았습니다. 모든 항목은 공식 페이지에서 조건을 확인했고 개인정보는 넣지 않았습니다. 2026-12-25 공식 가격 페이지를 확인해 You.com($100 API 크레딧, 60일)과 Berget AI(€5 시작 크레딧 Trial)를 새로 더했고, 서울시 청년 AI 성장권 접수 일정을 공식 공지 기준(사회배려청년 우선접수 2026.12.21.~2027.1.29., 모든 청년 본접수 2027.1.4. 10:00~1.29. 17:00)으로 정정했습니다.",
+ "updated": "2026-12-26T07:00:00+09:00",
+ "updated_label": "2026-12-26",
+ "note": "2026-12-26 기준 AI 무료 크레딧·API 무료 이용권·무료 라이선스 위주로 정리했습니다(일반 정부 복지·적금·세금은 넣지 않음). 만료 0건, 신규 2건(Devin × ChatGPT $200 클라우드 크레딧 30일·NVIDIA 빌드 무료 API 33개 모델)을 더했습니다.",
  "benefits": [
   {
    "id": "benefit-vaaya-free-llm",
@@ -1813,6 +1813,40 @@
    "url": "https://berget.ai/pricing",
    "image": null,
    "verified_at": "2026-12-25"
+  },
+  {
+   "id": "devin-chatgpt-200-credit",
+   "brand": "Devin (Cognition)",
+   "channel": "Devin 요금 페이지 · ChatGPT 계정 연결",
+   "title": "$200 클라우드 크레딧 30일 무료 · Devin",
+   "benefit_category": "ai",
+   "deadline": "2027-01-03",
+   "start": "2026-12-23",
+   "credit": true,
+   "summary": "유료 ChatGPT 요금제(Go·Plus·Pro 또는 공유를 허용한 Business)와 GitHub 계정을 Devin에 연결하면 30일간 $200 Devin Cloud 크레딧과 Devin Bots를 무료로 쓸 수 있어요. 카드 등록·자동 결제는 없고, GPT 모델 사용량은 본인 ChatGPT 한도에서 차감돼요.",
+   "conditions": "혜택 Devin Free with ChatGPT — $200 Cloud 크레딧 30일(수령일부터)·Devin Bots, 카드 불필요 / 대상 ChatGPT Go·Plus·Pro 구독자 또는 관리자가 요금제 공유를 허용한 Business(Free·Enterprise 제외), 유료 Devin 요금제를 쓰지 않는 신규·무료 계정 / 조건 GitHub 계정 연결 + Settings > Connections에서 Continue with ChatGPT로 요금제 공유 / 신청 app.devin.ai/chatgpt, 2027.1.3.까지 교환(마감 시각 미공개) / 주의 GPT 사용량은 ChatGPT 한도에서 차감, 하루·전체 지급 수량 소진 시 종료 가능",
+   "restriction": "유료 ChatGPT 구독자 + GitHub 계정",
+   "restriction_type": "plan",
+   "url": "https://app.devin.ai/chatgpt",
+   "image": "./images/benefit-devin-chatgpt-200-credit.png",
+   "verified_at": "2026-12-26"
+  },
+  {
+   "id": "nvidia-build-free-api",
+   "brand": "NVIDIA",
+   "channel": "build.nvidia.com · Developer Program",
+   "title": "무료 API 체험 · 33개 모델 (Qwen4·Kimi K3.1)",
+   "benefit_category": "ai",
+   "deadline": "상시",
+   "start": null,
+   "credit": true,
+   "summary": "NVIDIA Developer Program에 이메일만 가입하면 build.nvidia.com에서 NVIDIA가 호스팅하는 33개 모델(Nemotron·Qwen4 35B·Kimi K3.1 Pro·GLM 5.3 Flash 등)의 API 키를 무료로 받아요. 카드 없이 시제품 테스트용으로 쓸 수 있고 웹 화면 사용은 차감되지 않아요.",
+   "conditions": "서비스 NVIDIA NIM API (build.nvidia.com) / 제공 NVIDIA / 무료 범위 모델 33종(대화·추론 14종 포함: Qwen4 35B·Kimi K3.1 Pro·Nemotron 3 Ultra·GLM 5.3 Flash·MiniMax M3.1 Flash·Inkling 2 등), 공식 OpenAI 호환 엔드포인트 https://integrate.api.nvidia.com/v1 / 조건 이메일 가입(Developer Program), 카드 불필요, 속도 제한 비공개(포럼 기준 분당 약 40회) / 주의 약관상 프로토타입·내부 평가용만 허용(상용 서비스 사용 금지), 프롬프트가 NVIDIA 모델 개선에 쓰일 수 있음, 모델 목록이 자주 바뀜",
+   "restriction": "누구나 (이메일 가입, 프로토타입·평가용)",
+   "restriction_type": null,
+   "url": "https://build.nvidia.com/models",
+   "image": "./images/benefit-nvidia-build-free-api.png",
+   "verified_at": "2026-12-26"
   }
  ]
 }

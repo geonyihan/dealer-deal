@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-25T07:00:00+09:00",
- "updated_label": "2026-12-25",
- "note": "2026-12-25 기준 접수 중인 AI 창작 공모전만 수록했습니다. 개발·코딩 경진대회는 넣지 않고 음악·영상·그림(디자인)·아이디어 네 축으로만 정리했어요. 마감이 지난 2건(12/24 마감 AiM 크리스마스 캐럴·중기부 지역 중소기업 AI 숏폼)을 정리하고, 공식 페이지에서 확인한 감성사운드 AI 작곡 콘테스트(12/24~1/24, 총 300만원)를 새로 더했습니다.",
+ "updated": "2026-12-26T07:00:00+09:00",
+ "updated_label": "2026-12-26",
+ "note": "2026-12-26 기준 접수 중(예정 포함)인 AI 창작 공모전만 수록했습니다. 개발·코딩 경진대회는 넣지 않고 음악·영상·그림(디자인)·아이디어 네 축으로 정리했어요. 만료 0건, 신규 1건(nAIvy 1월 베스트 AI 영상 공모전, 1/1~1/31, 총 100만원)을 더했습니다.",
  "contests": [
   {
    "id": "wanggeon-curry-ai-shortform",
@@ -665,6 +665,25 @@
    "url": "https://gamsungsound.com/aicontest",
    "image": "./images/contest-gamsung-ai-song-contest-2027.png",
    "verified_at": "2026-12-25"
+  },
+  {
+   "id": "naivy-best-ai-video-2027-01",
+   "brand": "nAIvy",
+   "channel": "공식 홈페이지 접수 (AI 영상 프로젝트 등록 시 자동 응모)",
+   "title": "총상금 100만원 · 1월 베스트 AI 영상",
+   "event_name": "1월 nAIver 베스트 AI 영상 공모전",
+   "prize_note": "1등 50만원 · 2등 30만원 · 3등 20만원 (총 100만원)",
+   "field": "video",
+   "global": false,
+   "deadline": "2027-01-31",
+   "start": "2027-01-01",
+   "summary": "nAIvy가 매달 여는 베스트 AI 영상 공모전의 1월 회차예요. 본인이 AI로 만든 영상을 유튜브·인스타그램 릴스·틱톡·스레드·X에 올리고 nAIvy 영상 프로젝트로 등록하면 자동으로 응모돼요. 1등 50만원 등 총 100만원을 줘요.",
+   "conditions": "공모명 1월 nAIver 베스트 AI 영상 공모전 / 주최 nAIvy / 접수 2027.1.1. 00:00~1.31. 23:59 / 자격 본인이 AI로 제작한 영상으로 참가하는 창작자(타인 저작물 무허가 사용 제외) / 주제 장르 제한 없음 / 방법 유튜브·인스타그램 릴스·틱톡·스레드·X에 영상을 올리고 nAIvy 영상 프로젝트로 등록 / 시상 1등 50만원·2등 30만원·3등 20만원 / 참가비 없음",
+   "restriction": "누구나 (본인이 제작한 AI 영상)",
+   "restriction_type": null,
+   "url": "https://www.naivy.io/contests",
+   "image": "./images/contest-naivy-best-ai-video-2027-01.png",
+   "verified_at": "2026-12-26"
   }
  ]
 }

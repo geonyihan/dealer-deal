@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-25T07:00:00+09:00",
- "updated_label": "2026-12-25",
- "note": "AI 툴·플랫폼이 직접 여는 공식 콘테스트만 수록했습니다. 2026-12-24에 Higgsfield·Kling AI·Runway·Chroma Awards·Meshy 공식 페이지를 확인해 마감이 지난 1건(AZ8×Kling 12/23 마감)을 정리했고, Higgsfield WCC Special: Zephyr·Kling AI 4.5 액션 필름·애니메이션·Holiday Sparks #11·Chroma Awards S2·Meshy Z-Axis·Runway AI Festival·Showrunner 등 접수 중인 대회를 그대로 유지했습니다. 새로 열린 공식 대회는 확인되지 않았습니다.",
+ "updated": "2026-12-26T07:00:00+09:00",
+ "updated_label": "2026-12-26",
+ "note": "2026-12-26 기준 AI 툴·플랫폼이 직접 여는 공식 콘테스트만 수록했습니다. 12/25 마감 Magnific × Kling Santa Auditions 1건을 정리하고, Higgsfield 공식 콘테스트 페이지에서 확인한 Arena Zero Contest(12/23~2027.1.6 22:00 UTC, 그랑프리 $50,000)를 새로 더했습니다.",
  "aitools": [
   {
    "id": "higgsfield-wcc-special-zephyr",
@@ -130,27 +130,6 @@
    "verified_at": "2026-12-16"
   },
   {
-   "id": "magnific-kling-santa-auditions-2026",
-   "brand": "Magnific × Kling",
-   "channel": "Magnific Space 제작 · SNS 공개 후 출품",
-   "platform": "kling",
-   "title": "총 $50,000 · 15~60초 산타 오디션 AI 영상",
-   "event_name": "Santa Auditions — AI film contest sponsored by Magnific and Kling",
-   "value_note": "1위 $25,000 · 2위 $15,000 · 3위 $10,000 (총 $50,000)",
-   "prize_note": "현금 총 $50,000 — 1위 $25,000 · 2위 $15,000 · 3위 $10,000, 세금·송금 수수료는 수령자 부담",
-   "field": "video",
-   "global": true,
-   "start": "2026-12-04",
-   "deadline": "2026-12-25",
-   "summary": "Magnific과 Kling이 함께 여는 AI 영화 공모전이에요. Magnific 안에서 Kling 4.0으로 15~60초 '산타 오디션' 영상을 만들고 공개 게시한 뒤 Magnific에서 출품하면 돼요. 심사는 독창성·스토리텔링·기술·비주얼·과제 적합성으로 보고, 1위에 $25,000을 줘요.",
-   "conditions": "대회명 Santa Auditions / 주최 Magnific AI(스페인) · 후원 Kling / 접수 2026.12.4(금)~12.25(금), 공고에 마감 시각·시간대 표기 없음(접수 시점 기준) / 자격 만 18세 이상 개인·기업(참가·상금 지급이 허용된 국가) / 규격 15~60초, 720p 이상, 세로 9:16 또는 가로 16:9, 이전에 공개하지 않은 창작물, Magnific 안에서 Kling 4.0으로 생성 / 제출 공개 게시물에 #SantaByMagnific 태그와 Magnific·Kling 표기 후 Magnific Space에서 'Enter the contest'로 출품(게시만으로는 응모 안 됨), 필요 시 원본 클립·작업 증빙 요청 / 출품 수 제한 없음(작품마다 별도 게시·출품), 1인 1상 / 심사 2026.12.26~2027.1.5, 발표 2027.1.14 / 참가비 없음",
-   "restriction": "만 18세 이상 개인·기업 (해외)",
-   "restriction_type": "age",
-   "url": "https://www.magnific.com/santa-auditions",
-   "image": null,
-   "verified_at": "2026-12-16"
-  },
-  {
    "id": "piclumen-happywan-challenge",
    "brand": "PicLumen × HappyWan",
    "channel": "공식 챌린지 페이지 제출",
@@ -212,6 +191,27 @@
    "url": "https://kling.ai/app/activity-zone/brand-activity?id=961103821860646958",
    "image": "./images/aitool-kling-45-action-film-challenge.png",
    "verified_at": "2026-12-20"
+  },
+  {
+   "id": "higgsfield-arena-zero-2027",
+   "brand": "Higgsfield",
+   "channel": "Higgsfield 공식 콘테스트 페이지 제출",
+   "platform": "higgsfield",
+   "title": "$50,000 · Arena Zero 오리지널 에피소드",
+   "event_name": "Arena Zero Contest",
+   "value_note": "그랑프리 $50,000 1명 · 파이널리스트 3명 · 아너러블 멘션 12명",
+   "prize_note": "그랑프리 $50,000 1명 · 파이널리스트 3명 · 아너러블 멘션 12명 (심사 후 지급, 상세 상금은 공식 규정 참조)",
+   "field": "video",
+   "global": true,
+   "start": "2026-12-23",
+   "deadline": "2027-01-06",
+   "summary": "Higgsfield의 시리즈 'Arena Zero' 세계관에서 5~15분짜리 오리지널 에피소드를 만드는 콘테스트예요. Higgsfield Contest Project에서 생성하고 공식 캐릭터를 중심에 넣어 유튜브·인스타그램에 공개한 뒤 1월 6일 22:00 UTC(한국시간 1월 7일 07:00)까지 제출하면 그랑프리 5만 달러를 줘요.",
+   "conditions": "이벤트명 Arena Zero Contest / 주최 Higgsfield / 기간 2026.12.23. 22:00 UTC 개막, 12.30. 22:00 UTC 제출 시작~2027.1.6. 22:00 UTC 마감(한국시간 1.7.(목) 07:00) / 발표 2027.1.16. 22:00 UTC까지 / 자격 만 18세 이상 전 세계(Higgsfield 무료·유료 계정 모두 가능, 최대 4인 팀) / 주제 공식 Asset Pack 캐릭터 최소 1명을 중심으로 한 오리지널 에피소드(시리즈 기존 영상 재사용 불가) / 규격 5~15분, MP4·MOV 최대 4K, 16:9 또는 21:9(세로 불가), 공식 워터마크·팩샷 필수, 비영어 대사엔 영어 자막 / 제출 Higgsfield Contest Project에서 생성 → 유튜브·인스타그램 공개 게시(지정 문구)·링크 제출 / 참가비 없음(생성에 Higgsfield 크레딧 사용)",
+   "restriction": "만 18세 이상 (전 세계, 무료 계정 가능)",
+   "restriction_type": "age",
+   "url": "https://higgsfield.ai/contests/arena-zero",
+   "image": "./images/aitool-higgsfield-arena-zero-2027.png",
+   "verified_at": "2026-12-26"
   }
  ]
 }
