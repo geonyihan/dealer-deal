@@ -2583,7 +2583,7 @@
    "conditions": "이벤트명 MacTrast iPhone 17 Giveaway / 주최 MacTrast / 마감 2027.2.26. 23:59 PST(한국시간 2.27. 16:59) / 자격 전 세계, 만 18세 이상, 현지법 금지 지역 제외(한국 포함) / 방법 Gleam 폼(이름·이메일·18세 확인) + 보너스 액션·매일 보너스 응모 / 주의 Gleam 위젯·보너스 액션(팔로우 등) 필요 / 경품 iPhone 17 256GB ($799), 1명 / 발표·수령 조건 스폰서 페이지 미기재",
    "restriction": "만 18세 이상 · 전 세계",
    "restriction_type": "age",
-   "url": "https://gleam.io/",
+   "url": "https://www.mactrast.com/category/giveaways/",
    "image": "./images/event-mactrast-iphone-17-giveaway-2027.jpg",
    "verified_at": "2026-12-28",
    "entry_easy": false
@@ -2603,7 +2603,7 @@
    "conditions": "이벤트명 BlueandQueenie — iiyama Titan Falcon 32″ Monitor Giveaway / 주최 BlueandQueenie × iiyama G-Master / 마감 2027.1.15. 23:59 UTC(한국시간 1.16. 08:59) / 자격 전 세계, void where prohibited(한국 포함) / 방법 Gleam 무료 1회 응모 + 보너스 액션 / 주의 Gleam 계정·보너스 액션 필요 / 경품 iiyama GB3290QSU 32인치 QHD 240Hz + Silent Hill: Townfall Steam 코드, £600, 1명",
    "restriction": "전 세계 (Gleam 응모)",
    "restriction_type": null,
-   "url": "https://winthegear.com/giveaway/iiyama-titan-falcon/",
+   "url": "https://gleam.io/giveaways/lNV6C",
    "image": "./images/event-blueandqueenie-iiyama-monitor-2027.jpg",
    "verified_at": "2026-12-28",
    "entry_easy": false
@@ -2617,13 +2617,13 @@
    "value_note": "BlackWidow V4 Low-Profile TKL HyperSpeed 키보드 + Cobra Pro 마우스 + TOUGEN ANKI 티셔츠, 3명",
    "prize_category": "tech",
    "category": "form",
-   "deadline": "2027-01-01",
+   "deadline": "2027-01-02",
    "start": null,
    "summary": "Razer가 Axon × TOUGEN ANKI 콜라보로 키보드·마우스·티셔츠 세트를 3명에게 줘요. Gleam에서 8개 액션을 하나씩 하면 1개씩 응모가 쌓여요. 전 세계 대상이에요.",
    "conditions": "이벤트명 Razer — Axon × TOUGEN ANKI Giveaway / 주최 Razer / 마감 2027.1.1. 23:59 PT(한국시간 1.2. 16:59) / 자격 전 세계, void where prohibited(한국 포함) / 방법 Gleam 8개 액션 각 1응모 / 주의 Gleam 계정 로그인·액션 필요 / 경품 BlackWidow V4 Low-Profile TKL HyperSpeed·Cobra Pro·TOUGEN ANKI 티셔츠, 3명 / 발표 후 7일 내 통지",
    "restriction": "전 세계 (Gleam 응모)",
    "restriction_type": null,
-   "url": "https://winthegear.com/giveaway/razer-axon-tougen-anki-giveaway/",
+   "url": "https://gleam.io/giveaways/SOXch",
    "image": "./images/event-razer-tougen-anki-giveaway-2027.jpg",
    "verified_at": "2026-12-28",
    "entry_easy": false
@@ -2663,7 +2663,7 @@
    "conditions": "이벤트명 Misty Mountain Gaming — December 2026 Giveaway / 주최 Misty Mountain Gaming(미국) / 마감 2027.1.1. 07:59 UTC(한국시간 16:59) / 자격 전 세계, void where prohibited(한국 포함) / 방법 Gleam 1회 무료 응모 / 주의 Gleam 계정 필요 / 경품 mistymountaingaming.com $500 쇼핑 코드, 1명 / 당첨 1월 첫째 주 이메일",
    "restriction": "전 세계 (Gleam 응모)",
    "restriction_type": null,
-   "url": "https://winthegear.com/giveaway/misty-mountain-gaming-500/",
+   "url": "https://gleam.io/JRkAg/december-2026-giveaway",
    "image": "./images/event-misty-mountain-gaming-2026-12.jpg",
    "verified_at": "2026-12-28",
    "entry_easy": false
