@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-28T18:30:00+09:00",
- "updated_label": "2026-12-28",
- "note": "2026-12-28 저녁 글로벌 AI 영화·영상 공모 8건을 공식 페이지에서 확인해 더했습니다 — OMNI 국제 AI 영화제 도쿄 2027, ReelFlix AI 시리즈 컴페티션, BLOOM 생성AI 영상 공모(일본), ADC 106th AI Filmmaking–CapCut AI, EU–China Film Festival AI Cinema, HKUST AI Film Festival 2027, +RAIN Film Festival 2027, 제1회 제주AI국제시네마어워즈 2027. 모두 무료 출품·해외 참여 가능.",
+ "updated": "2026-12-29T07:00:00+09:00",
+ "updated_label": "2026-12-29",
+ "note": "2026-12-29 기준 접수 중(예정 포함)인 AI 창작 공모전만 수록했습니다. 만료 0건, 신규 2건(코스노리 AI 영상 공모전 1/4~1/29 · 우분투하우스 AI 영상 공모전 ~3/10)을 더했습니다.",
  "contests": [
   {
    "id": "wanggeon-curry-ai-shortform",
@@ -836,6 +836,44 @@
    "url": "https://ingvrew-cyber.github.io/jeju-ai-cinema-awards/",
    "image": "./images/contest-jeju-ai-international-cinema-awards-2027.jpg",
    "verified_at": "2026-12-28"
+  },
+  {
+   "id": "cosnori-ai-video-2027",
+   "brand": "코스노리",
+   "channel": "공식 홈페이지 접수 · 개인 SNS 업로드",
+   "title": "총상금 1,300만원 · 코스노리 AI 영상",
+   "event_name": "코스노리, 상상 그 이상 2027 코스노리 AI 영상 공모전",
+   "prize_note": "대상 500만원 · 최우수 2팀 각 200만원 · 우수 3팀 각 100만원 · 취향저격상 5팀 각 20만원 (총 1,300만원) + 참여자 전원 본품",
+   "field": "video",
+   "global": false,
+   "deadline": "2027-01-29",
+   "start": "2027-01-04",
+   "summary": "토탈 뷰티 브랜드 코스노리가 여는 AI 영상 공모전이에요. 코스노리 메인 제품을 주인공으로 한 1분 이내 AI 영상을 만들어 공통 주제 'BEST & NEXT'와 선택 주제(코스노리가 살아 움직인다면? / 세상에 없던 코스노리 광고)를 담으면 돼요. 총상금 1,300만원과 참여자 전원 본품을 줘요.",
+   "conditions": "공모명 코스노리, 상상 그 이상 / 주최 코스노리 / 기간 참가 신청 2027.1.4.~1.29., 작품 제출 1.11.~1.29., SNS 업로드 1.27.~1.29. / 자격 AI 콘텐츠 제작에 관심 있는 누구나 / 주제 공통 BEST & NEXT + 선택 1(코스노리가 살아 움직인다면? 또는 세상에 없던 코스노리 광고) / 규격 1분 이내 MP4, FHD 이상, 9:16 또는 16:9, 1GB 이내, 1팀 최대 3작품 / 시상 대상 500만원·최우수 2팀 각 200만원·우수 3팀 각 100만원·취향저격상 5팀 각 20만원, 참여자 전원 본품 / 발표 1차 후보작 2.3., 최종 2.17.",
+   "restriction": "누구나",
+   "restriction_type": null,
+   "url": "https://cosnori-ai-contest-2027.graceclub-9008.chatgpt.site/",
+   "image": "./images/contest-cosnori-ai-video-2027.png",
+   "verified_at": "2026-12-29"
+  },
+  {
+   "id": "ubuntu-house-ai-video-2027",
+   "brand": "우분투하우스",
+   "channel": "공식 홈페이지 온라인 접수 · 개인 SNS 공개",
+   "title": "총상금 200만원 · 우분투하우스 AI 영상",
+   "event_name": "우분투하우스 AI 영상 공모전",
+   "prize_note": "1등 100만원 1명 · 2등 50만원 1명 · 참가상 추첨 10명 신세계상품권 5만원권",
+   "field": "video",
+   "global": false,
+   "deadline": "2027-03-10",
+   "start": "2026-12-21",
+   "summary": "㈜우분투하우스가 회사를 알리는 20~40초 세로형 AI 영상(쇼츠·릴스)을 공모해요. 특허증 그림을 넣고 상상 장면에 'AI 연출 장면' 표시와 필수 해시태그를 붙여 개인 SNS에 올린 뒤 홈페이지에서 링크를 접수하면 돼요. 참가비는 무료예요.",
+   "conditions": "공모명 우분투하우스 AI 영상 공모전 / 주최 주식회사 우분투하우스 / 기간 2026.12.21.~2027.3.10. 14:00 / 자격 만 19세 이상 성인 누구나(개인 작품 수 자유, 수상은 1인 1상) / 규격 세로 9:16, 20~40초, mp4 / 방법 개인 유튜브·인스타그램 전체 공개 업로드(필수 해시태그 #우분투하우스 #주택마련, AI 제작 고지 문구) 후 홈페이지에서 영상 링크 접수 / 시상 1등 100만원 1명·2등 50만원 1명·참가상 추첨 10명 신세계상품권 5만원권 / 발표 2027.3.17.",
+   "restriction": "만 19세 이상 성인",
+   "restriction_type": "age",
+   "url": "https://xn--ln2bt3auz2asuh.com/house-preview/ai-video-entry.html",
+   "image": "./images/contest-ubuntu-house-ai-video-2027.png",
+   "verified_at": "2026-12-29"
   }
  ]
 }

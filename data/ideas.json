@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-28T07:00:00+09:00",
- "updated_label": "2026-12-28",
- "note": "2026-12-28 기준 접수 중(예정 포함)인 아이디어 공모전입니다. 개발·코딩·해커톤은 넣지 않았습니다. 만료 0건, 신규 2건(한전KPS 윤리·인권 아이디어 공모전 ~12/31, 시민의회 활성화 프로젝트 공모전 1/1~1/31)을 더했습니다.",
+ "updated": "2026-12-29T07:00:00+09:00",
+ "updated_label": "2026-12-29",
+ "note": "2026-12-29 기준 접수 중(예정 포함)인 아이디어 공모전입니다. 개발·코딩·해커톤은 넣지 않았습니다. 만료 1건(제주들불축제 아이디어 12/28) 정리, 신규 0건(변동 없음).",
  "ideas": [
   {
    "id": "namhae-rainbow-tower-name",
@@ -272,24 +272,6 @@
    "url": "https://www.upa.or.kr/portal/board/post/view.do?bcIdx=676&idx=16863&mid=0601000000",
    "image": "./images/idea-upa-bunkering.jpg",
    "verified_at": "2026-12-21"
-  },
-  {
-   "id": "jejubul-festival-idea-2027",
-   "brand": "제주들불축제사무국(제주시 관광진흥과)",
-   "channel": "이메일 접수 (riyung@korea.kr) · 등기우편",
-   "title": "총 200만원 · 2027 제주들불축제 아이디어",
-   "event_name": "2027 제주들불축제 전국 아이디어 공모",
-   "prize_note": "최우수 1명 100만원 · 우수 1명 50만원 · 장려 2명 각 25만원 (총 200만원·4명)",
-   "category": "plan",
-   "deadline": "2026-12-28",
-   "start": "2026-12-15",
-   "summary": "제주들불축제를 지속 가능한 축제로 만들 아이디어를 전 국민에게 받는 공모예요. 미디어아트 연출, 실제 불 활용, 신규 콘텐츠, 운영·환경 개선 중 하나 이상을 제안하면 최우수 100만원 등 총 200만원을 줘요.",
-   "conditions": "공모명 2027 제주들불축제 전국 아이디어 공모(제주시 공고 제2026-4256호) / 주최 제주들불축제사무국(제주시 관광진흥과) / 기간 2026.12.15.(화)~12.28.(월) 18:00 / 자격 제주들불축제에 관심 있는 전 국민 누구나(1인 최대 2건) / 주제 미디어아트 연출, 오름 밖 행사장 실제 불 활용, 신규 콘텐츠, 축제 운영·환경 개선 / 제출 제주시 홈페이지 고시공고의 공모신청서(개인정보 동의서 포함) / 접수 이메일 riyung@korea.kr 또는 등기우편, 접수 후 유선 확인(064-728-2753) / 시상 최우수 100만원·우수 50만원·장려 2명 각 25만원 / 발표 2027년 1월 예정",
-   "restriction": "전 국민 누구나",
-   "restriction_type": "nationality",
-   "url": "https://eminwon.jejusi.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?context=NTIS&homepage_pbs_yn=Y&jndinm=OfrNotAncmtEJB&method=selectOfrNotAncmt&methodnm=selectOfrNotAncmtRegst&not_ancmt_mgt_no=110675&subCheck=Y",
-   "image": null,
-   "verified_at": "2026-12-22"
   },
   {
    "id": "lh-newtown-innovation-idea-2027",
