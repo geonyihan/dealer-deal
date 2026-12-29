@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-29T07:00:00+09:00",
- "updated_label": "2026-12-29",
- "note": "2026-12-29 기준 AI 툴·플랫폼이 직접 여는 공식 콘테스트만 수록했습니다. 만료 1건(Kling 4.5 액션 챌린지 — 한국시간 12/29 00:59 종료) 정리, 신규 0건(변동 없음).",
+ "updated": "2026-12-30T07:00:00+09:00",
+ "updated_label": "2026-12-30",
+ "note": "2026-12-30 기준 AI 툴·플랫폼이 직접 여는 공식 콘테스트만 수록했습니다. 만료 0건, 신규 1건(Higgsfield Animation Contest — 총상금 $500,000, 3~20분 애니메이션 ~1/26).",
  "aitools": [
   {
    "id": "higgsfield-wcc-special-zephyr",
@@ -233,6 +233,27 @@
    "url": "https://filmfreeway.com/MetaMorphxTapNow",
    "image": "./images/aitool-metamorph-tapnow-winter-2027.jpg",
    "verified_at": "2026-12-28"
+  },
+  {
+   "id": "higgsfield-animation-contest-2027",
+   "brand": "Higgsfield",
+   "channel": "공식 콘테스트 페이지 제출 (YouTube·Instagram·X 공개 게시)",
+   "platform": "higgsfield",
+   "title": "$500,000 · Higgsfield Animation Contest",
+   "event_name": "Higgsfield Animation Contest",
+   "value_note": "총 $500,000 — 1위 $150,000 · 2위 $75,000 · 3위 $55,000 · Audience Choice $55,000 · 카테고리상 12명 각 $10,000 · 우수상 9명 각 $5,000",
+   "prize_note": "총 $500,000 현금, 25개 시상 — 1위 $150,000, 2위 $75,000, 3위 $55,000, Audience Choice 1명 $55,000, Worldbuilder·Showrunner·Visionary·Hybrid Artist·Wild Card 카테고리상 12명 각 $10,000, Honorable Mention 9명 각 $5,000. 프로젝트당 최대 100,000 Higgsfield 크레딧 제작 지원",
+   "field": "video",
+   "global": true,
+   "start": "2026-12-29",
+   "deadline": "2027-01-26",
+   "summary": "Higgsfield가 여는 애니메이션 공모전이에요. Higgsfield 콘테스트 프로젝트에서 3~20분 애니메이션 영화를 만들어 유튜브·인스타그램에 전체 영상, X에 영상 또는 하이라이트를 공개하고 2027년 1월 26일까지 제출하면 돼요. 스타일·장르 제한 없음, 혼자 또는 3인까지 팀 출품, 총상금 50만 달러예요.",
+   "conditions": "공모명 Higgsfield Animation Contest / 주최 Higgsfield / 접수 2026.12.29. 오픈, 제출 마감 2027.1.26. (한국시간 1.26. 마감·현지 시각은 공식 페이지 확인) / 자격 전 세계 누구나(혼자 또는 3인까지 팀, Higgsfield 계정) / 출품 3~20분 애니메이션 영화(16:9·21:9), Higgsfield 콘테스트 프로젝트에서 제작 + 공식 워터마크·팩샷 삽입 / 게시 YouTube·Instagram 전체 영상 + X 영상·하이라이트 공개(결과 발표까지 유지) / 시상 총 $500,000(1위 $150,000·2위 $75,000·3위 $55,000·Audience Choice $55,000·카테고리상 12명 각 $10,000·우수상 9명 각 $5,000) / 발표 2027.2.9.까지 예비 결과 / 유의 출품 수 무제한, 영화마다 별도 프로젝트·게시물 필요",
+   "restriction": "전 세계 (18세 이상·Higgsfield 계정)",
+   "restriction_type": null,
+   "url": "https://higgsfield.ai/contests/animation-contest",
+   "image": "./images/aitool-higgsfield-animation-contest-2027.png",
+   "verified_at": "2026-12-30"
   }
  ]
 }

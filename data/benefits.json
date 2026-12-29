@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-29T07:00:00+09:00",
- "updated_label": "2026-12-29",
- "note": "2026-12-29 기준 AI 무료 크레딧·API 무료 이용권·무료 라이선스 위주로 정리했습니다(일반 정부 복지·적금·세금은 넣지 않음). 만료 0건, 신규 0건(변동 없음).",
+ "updated": "2026-12-30T07:00:00+09:00",
+ "updated_label": "2026-12-30",
+ "note": "2026-12-30 기준 AI 무료 크레딧·API 무료 이용권·무료 라이선스 위주로 정리했습니다(일반 정부 복지·적금·세금은 넣지 않음). 만료 0건, 신규 1건(Sakana Code 런치 크레딧 $10 — 선착순 5,000계정 ~1/31).",
  "benefits": [
   {
    "id": "benefit-vaaya-free-llm",
@@ -2289,6 +2289,23 @@
    "url": "https://devin.ai/pricing",
    "image": "./images/benefit-devin-free-plan.jpg",
    "verified_at": "2026-12-28"
+  },
+  {
+   "id": "sakana-code-launch-credit",
+   "brand": "Sakana AI",
+   "channel": "Sakana Code 공식 페이지 · CLI 로그인",
+   "title": "$10 무료 크레딧 · Sakana Code 런치",
+   "benefit_category": "ai",
+   "deadline": "2027-01-31",
+   "start": "2026-12-15",
+   "credit": true,
+   "summary": "Sakana Code 앱이나 CLI에서 Sakana API Platform 계정으로 로그인하면 $10 크레딧을 한 번 받을 수 있어요. 신규·기존 계정 모두 대상이고, 앱·CLI는 무료이며 모델 사용만 종량 과금이에요. 선착순 5,000계정 한도예요.",
+   "conditions": "혜택 Sakana Code 런치 크레딧 $10 (계정당 1회) / 제공 Sakana AI / 기간 2026.12.15.~2027.1.31.(일) 23:59 JST(한국시간 22:59) / 대상 신규·기존 Sakana API Platform 계정 모두, 선착순 5,000계정(한도 도달 시 조기 종료) / 방법 Sakana Code 앱(macOS) 또는 CLI 설치 후 'sakana login'으로 Sakana API Platform 로그인 → 조건 충족 계정에 크레딧 지급(console.sakana.ai 잔액) / 유효기간 지급일로부터 1개월 / 주의 대상 판정은 Sakana AI 재량, 앱·CLI는 Apache 2.0 오픈소스, API 입력·출력은 기본 모델 학습에 사용될 수 있어 설정에서 옵트아웃 필요",
+   "restriction": "누구나 (Sakana API Platform 계정, 선착순 5,000명)",
+   "restriction_type": "signup",
+   "url": "https://sakana.ai/code/",
+   "image": "./images/benefit-sakana-code-launch-credit.png",
+   "verified_at": "2026-12-30"
   }
  ]
 }
