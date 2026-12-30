@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-30T07:00:00+09:00",
- "updated_label": "2026-12-30",
- "note": "2026-12-30 기준 접수 중(예정 포함)인 아이디어 공모전입니다. 개발·코딩·해커톤은 넣지 않았습니다. 만료 1건(KAMCO 특별채무조정 프로그램 새 이름 12/29) 정리, 신규 0건(변동 없음).",
+ "updated": "2026-12-31T00:05:00+09:00",
+ "updated_label": "2026-12-31",
+ "note": "2026-12-31 기준 접수 중(예정 포함)인 아이디어 공모전입니다. 개발·코딩·해커톤은 넣지 않았습니다. 만료 1건(KAMCO 특별채무조정 프로그램 새 이름 12/29) 정리, 신규 0건(변동 없음). 저녁 점검: 복권기금 아이디어 공모전 마감을 '상시'로, 링크를 깨진 공고 페이지에서 공식 구글폼으로 수정. 신규 1건 추가 — 국립특수교육원 특수교육 실태조사 데이터 시스템 명칭 공모전(~1/4, 최우수 20만·우수 5만원).",
  "ideas": [
   {
    "id": "namhae-rainbow-tower-name",
@@ -20,24 +20,6 @@
    "url": "https://www.namhae.go.kr/modules/saeol/gosi.do?amode=_view&not_ancmt_mgt_no=37479&pageCd=SM010110000&siteGubun=socialm&scd=01",
    "image": null,
    "verified_at": "2026-12-16"
-  },
-  {
-   "id": "schuman-challenge",
-   "brand": "주한유럽연합대표부",
-   "channel": "대표부 공지·구글폼",
-   "title": "브뤼셀 연수 · EU-한 정책 아이디어",
-   "event_name": "2026 슈만 챌린지: EU-한 파트너십 강화 정책 아이디어 공모전",
-   "prize_note": "대상 브뤼셀 연수 전액 지원(학생 3명+지도교수 1명) · 우수상 태블릿 등 부상 및 상장",
-   "category": "plan",
-   "deadline": "2026-12-30",
-   "start": "2026-11-18",
-   "summary": "EU-한 경제 협력과 공동 안보·평화를 주제로 영문 정책 에세이를 내는 공모전. 국내 대학(원)생 3인 1팀으로 12/30 23:59까지 구글폼 신청하고, 결선은 2027년 2월 브뤼셀 연수로 이어집니다.",
-   "conditions": "공모전명: 2026 슈만 챌린지 (Schuman Challenge Korea 2026-2027) / 주최 주한유럽연합대표부(EU 공공·문화외교 프로젝트) / 접수 2026.11.18 ~ 12.30 23:59, 온라인 신청서(구글폼) / 참가 국내 대학·대학원 재학(휴학 포함)생, 전공 무관, 3인 1팀(지도교수 1명 포함) / 주제 ①경쟁력과 공동의 경제 기회 ②공동 안보와 평화 / 제출 영문 정책 에세이 / 결선·시상 2027.2.26 예정 / 문의 info@eudiplomacykorea.eu",
-   "restriction": "국내 대학(원)생 3인 1팀",
-   "restriction_type": "target",
-   "url": "https://www.eeas.europa.eu/delegations/south-korea/gongmo-2026-syuman-chaellinji-eu-han-pateuneosib-ganghwaleul-wihan-jeongchaeg-aidieo-gongmojeon_ko",
-   "image": "./images/idea-schuman-challenge.jpg",
-   "verified_at": "2026-11-25"
   },
   {
    "id": "gifthada-slogan-2026",
@@ -168,38 +150,20 @@
   {
    "id": "bokgwon-fund-idea",
    "brand": "기획예산처 복권위원회",
-   "channel": "위원회 공지·구글폼",
+   "channel": "복권위원회 공지 · 구글폼",
    "title": "310만원 · 복권기금 사업 아이디어",
    "event_name": "2026년 복권기금 아이디어 공모전",
    "prize_note": "총 310만원 (최우수 100만+장관상 · 우수 3명 각 50만 · 장려 6명 각 10만)",
    "category": "plan",
-   "deadline": null,
+   "deadline": "상시",
    "start": "2026-01-05",
    "summary": "복권기금으로 새로 할 사업 아이디어를 상시 접수하는 공모. 주거안정·국가유공자 복지·소외계층 복지·문화예술 네 분야에서 500자 이상 사업내용을 구글폼으로 내면 됩니다.",
-   "conditions": "공모전명: 2026년 복권기금 아이디어 공모전 / 주최 기획예산처 복권위원회 / 상시 접수(2026.2.1 이후 접수건은 2027년 초 심사) / 참가 대한민국 국민이면 누구나 / 분야 ①저소득층 주거안정 ②국가유공자 복지 ③소외계층 복지·다문화가족 지원 ④문화·예술 진흥 / 제출 구글폼 온라인 접수, 사업내용 띄어쓰기 포함 500자 이상(미만은 접수 불가) / 심사 합목적성·실현가능성·효과성·창의성 / 발표 복권위원회·동행복권 홈페이지 / 문의 02-6370-3362, bokgwonfundcontest@gmail.com",
+   "conditions": "공모명 2026년 복권기금 아이디어 공모전 / 주최 기획예산처 복권위원회 / 기간 상시 접수(2026.2.1. 이후 접수건은 2027년 초 심사) / 참가 대한민국 국민이면 누구나 / 분야 ①저소득층 주거안정 ②국가유공자 복지 ③소외계층 복지·다문화가족 지원 ④문화·예술 진흥 / 제출 구글폼 온라인 접수, 사업내용 띄어쓰기 포함 500자 이상(미만은 접수 불가), 이름·생년월일·휴대폰·이메일 / 심사 합목적성·실현가능성·효과성·창의성 / 시상 최우수 1명 장관상+100만원, 우수 3명 각 50만원, 장려 6명 각 10만원 / 발표 기획예산처 복권위원회·동행복권 홈페이지 / AI 활용 시 사용 내용·명령어 기재 필수 / 문의 02-6370-3362, bokgwonfundcontest@gmail.com",
    "restriction": "대한민국 국민 누구나",
    "restriction_type": null,
-   "url": "http://www.bokgwon.go.kr/civil/contestInfo.jsp",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLScqEqIwpLzN4y8F-pm58QLasLYa4D_3Wu8DiM8xWR6MO1fuDA/viewform",
    "image": "./images/idea-bokgwon-fund-idea.jpg",
-   "verified_at": "2026-11-25"
-  },
-  {
-   "id": "jeju-new-elementary-name-2026",
-   "brand": "제주시교육지원청",
-   "channel": "이메일·우편·방문·온라인(유레카)",
-   "title": "상품권 50만원 이내 · 2028년 신설 초등학교 교명",
-   "event_name": "2028년 신설 공립 초등학교 교명 제안 공모",
-   "prize_note": "상품권 50만원 이내 (일정·다수 제안자 여부에 따라 변경·배분될 수 있음)",
-   "category": "naming",
-   "deadline": "2026-12-30",
-   "start": "2026-11-30",
-   "summary": "2028년 3월 제주시 오라이동에 문을 여는 신설 공립 초등학교의 이름을 제주도민에게서 공모해요. 1인 1건까지 제안할 수 있고, 제안 사유를 꼭 적어야 하며, 상품권 50만원 이내를 시상해요.",
-   "conditions": "공모명 2028년 신설 공립 초등학교 교명 제안 공모 / 주최 제주시교육지원청 / 기간 ~2026.12.30.(수) / 자격 제주도민 누구나, 1인 1건 / 대상 제주시 오라이동 79번지 일원 신설 초등학교(2028.3.1. 개교 예정, 12학급 195명) / 제출 교명 제안서 — 이메일 jejusi@korea.kr, 우편·방문(제주시교육지원청 행정지원과), 온라인 ksurv.kr/akM3PTw6Ozk / 제안 사유 필수, 기존 학교명 중복 지양 / 심사 적합성·적정성·참신성·용이성 / 시상 상품권 50만원 이내 / 발표 2027.1월 중 누리집 게시 / 문의 064-754-1371~3",
-   "restriction": "제주도민 누구나",
-   "restriction_type": "target",
-   "url": "https://www.jje.go.kr/jjse/board/view.jje?boardId=BBS_0000388&dataSid=1487409&menuCd=DOM_000001503001000000",
-   "image": null,
-   "verified_at": "2026-12-19"
+   "verified_at": "2026-12-30"
   },
   {
    "id": "buyeo-youth-policy-idea-2026",
@@ -326,6 +290,24 @@
    "url": "https://caforum.kr/posts/o7tr4Lk",
    "image": "./images/idea-citizens-assembly-project-contest-2027.png",
    "verified_at": "2026-12-28"
+  },
+  {
+   "id": "nise-sedata-name-contest-2027",
+   "brand": "국립특수교육원",
+   "channel": "공지사항 · 제안서 폼",
+   "title": "상품권 20만원·5만원 · 특수교육 데이터 시스템 이름",
+   "event_name": "특수교육 실태조사 데이터 활용 시스템 '명칭' 공모전",
+   "prize_note": "최우수 상품권 20만원 · 우수 상품권 5만원 (시상 인원 미표기)",
+   "category": "naming",
+   "deadline": "2027-01-04",
+   "start": "2026-12-14",
+   "summary": "국립특수교육원이 특수교육 실태조사 데이터를 보여 주는 시스템의 새 이름을 공모해요. 2008년부터 쌓인 조사 결과를 연도별로 비교하는 시스템(nise.go.kr/sedata)에 어울리는 국문 이름을 제안하면 최우수 상품권 20만원, 우수 상품권 5만원을 줘요.",
+   "conditions": "공모명 특수교육 실태조사 데이터 활용 시스템 '명칭' 공모전 / 주최 국립특수교육원(공지 제683호) / 기간 2026.12.14.(월)~2027.1.4.(월), 별도 마감 시각 표기 없음 / 대상 대한민국 국민 누구나 / 방법 시범 운영 시스템(nise.go.kr/sedata)을 써 보고 공지의 제안서 링크(sv.nise.go.kr/AAABcA)에서 새 이름(국문)과 제안 내용 작성, 5문항·약 5분, 이름·휴대전화번호 입력 / 시상 최우수 상품권 20만원 · 우수 상품권 5만원 / 발표 2027.1.11.(월) / 문의 041-537-1524",
+   "restriction": "대한민국 국민 누구나",
+   "restriction_type": null,
+   "url": "https://sv.nise.go.kr/AAABcA",
+   "image": null,
+   "verified_at": "2026-12-30"
   }
  ]
 }

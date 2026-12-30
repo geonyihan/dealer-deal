@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-30T07:00:00+09:00",
- "updated_label": "2026-12-30",
- "note": "2026-12-30 기준 접수 중(예정 포함)인 AI 창작 공모전만 수록했습니다. 만료 1건(한국벤처투자 모태펀드 AI 숏폼 12/29) 정리, 신규 1건(주한이스라엘대사관 마스코트 캐릭터 공모전 — AI 활용 가능 ~1/15)을 더했습니다. (검증 중 제외: 서울국제AI광고영상제 SIADAFF — 출품비 49,900원, 국민대·중앙대·동서대 등 재학생 한정 3건, 부산국제단편영화제 AI 부문 — 출품료 €15)",
+ "updated": "2026-12-31T00:05:00+09:00",
+ "updated_label": "2026-12-31",
+ "note": "2026-12-31 기준 접수 중(예정 포함)인 AI 창작 공모전만 수록했습니다. 만료 1건(한국벤처투자 모태펀드 AI 숏폼 12/29) 정리, 신규 1건(주한이스라엘대사관 마스코트 캐릭터 공모전 — AI 활용 가능 ~1/15)을 더했습니다. 저녁 점검: 'AI 툴' 탭(aitools.json)과 겹치던 Chroma Awards 시즌 2·Runway AIF 2027·Meshy Z-Axis Awards 3건을 이 탭에서 제거(aitools 탭에 최신 정보로 유지).",
  "contests": [
   {
    "id": "wanggeon-curry-ai-shortform",
@@ -211,25 +211,6 @@
    "verified_at": "2026-11-28"
   },
   {
-   "id": "chroma-awards-s2",
-   "brand": "ElevenLabs",
-   "channel": "공식 대회 페이지",
-   "title": "$450K+ · Chroma Awards 시즌 2",
-   "event_name": "Chroma Awards Season 2",
-   "prize_note": "총 $45만 이상 상금·여행 혜택, 부문별 시상(영화·뮤직비디오·광고·게임·비하인드 더 신) · ElevenLabs 어워드 별도 $22,000(22명) · 수상자 유급 인턴십 기회",
-   "field": "video",
-   "global": true,
-   "deadline": "2027-01-07",
-   "start": "2026-10-19",
-   "summary": "ElevenLabs가 여는 글로벌 AI 창작 경연. 영화·뮤직비디오·광고·게임·비하인드 더 신 5개 부문에 2026년 2월 1일 이후 만든 작품을 출품할 수 있고, 출품 수 제한이 없어요.",
-   "conditions": "공모명 Chroma Awards Season 2 / 주최 ElevenLabs / 접수 2026.10.19~2027.1.7 23:45(PT) / 부문 영화, 뮤직비디오, 광고, 게임, 비하인드 더 신, 학생 어워드 / 자격 누구나(국적 제한 없음), 2026.2.1 이후 제작 작품 / 출품 수 제한 없음, 단 한 작품은 한 카테고리에만 출품 / 상금 총 $45만 이상 + 부문별 상, ElevenLabs 활용작은 별도 어워드 자동 후보 / 시상식 2027.2.11 라이브스트림 / 공식 사이트 chromawards.com에서 접수",
-   "restriction": "누구나 (해외 참가 가능, 2026.2.1 이후 제작작)",
-   "restriction_type": null,
-   "url": "https://elevenlabs.io/ko/blog/chroma-awards-season-two-announcement",
-   "image": "./images/contest-chroma-awards.jpg",
-   "verified_at": "2026-11-28"
-  },
-  {
    "id": "adobaro-2027-shortform",
    "brand": "아도바 · 텐센트클라우드",
    "channel": "온라인 접수 (adobaRo AIGC Studio)",
@@ -306,25 +287,6 @@
    "verified_at": "2026-11-24"
   },
   {
-   "id": "zaxis-awards",
-   "brand": "Meshy",
-   "channel": "공식 홈페이지",
-   "title": "총 $30만 · Z-Axis 3D 어워즈",
-   "event_name": "Z-Axis Awards",
-   "prize_note": "총 $300,000 (트랙별 Gold $5,000·Silver $3,000·Bronze $1,000, 파이널리스트 $300 등 70+ 수상)",
-   "field": "art",
-   "deadline": "2027-01-24",
-   "start": "2026-11-17",
-   "summary": "AI로 만든 3D 작업을 겨루는 세계 최대 규모 3D 어워즈. 2027년 1월 24일까지 무료 접수하고, 게임·3D 프린팅·필름·테이블탑·XR·로보틱스 6개 트랙에서 시상합니다.",
-   "conditions": "대회명: Z-Axis Awards / 주최 Meshy, Make it 3D Fund 후원 / 접수 2026.11.17~2027.1.24 23:59 UTC, meshy.ai/z-axis-awards / 출품료 무료, 유료 플랜 가입 불필요 / 참가 자격 만 18세 이상 성인 누구나(전 세계, 거주 국가 제한은 출품 폼에서 확인) / 조건 3D가 작품의 핵심이고, 모델·텍스처·리깅·애니메이션 등 핵심 3D 자산 1개 이상에 AI를 사용 / 2026.2.1 이후 완성작이면 이미 공개한 작품도 가능 / 트랙 3D Printing·Gaming·Tabletop·Film & Visuals·XR·Robotics, 작품 1개는 한 트랙에만 / 제출 커버 이미지·데모 영상(YouTube·Vimeo·Bilibili) 또는 이미지, 제작 과정과 AI 활용 내역 / 시상 트랙별 Gold $5,000·Silver $3,000·Bronze $1,000(각 1명), 4~10위 $300, Build in Public 최대 $50,000 / 발표 2027.2.17, GDC 2027 시상식",
-   "restriction": "만 18세 이상 누구나",
-   "restriction_type": "age",
-   "url": "https://www.meshy.ai/z-axis-awards",
-   "image": "./images/contest-zaxis-awards.jpg",
-   "global": true,
-   "verified_at": "2026-11-24"
-  },
-  {
    "id": "storyleague-ai-trailer",
    "brand": "TNJ INTERNATIONAL",
    "channel": "공식 홈페이지 접수",
@@ -382,25 +344,6 @@
    "verified_at": "2026-12-14"
   },
   {
-   "id": "runway-aif-2027",
-   "brand": "Runway",
-   "channel": "온라인 접수 (Runway AIF)",
-   "title": "대상 $50,000 · AI 단편영화제",
-   "event_name": "Runway AI Film Festival 2027 (AIF 2027)",
-   "prize_note": "총 $100,000 상금 + 270만 크레딧 · 대상 $50,000+100만 크레딧, 금상 $25,000, 은상 $10,000",
-   "field": "video",
-   "global": true,
-   "deadline": "2027-04-05",
-   "start": "2026-11-18",
-   "summary": "Runway가 다섯 번째 AI 영화제 작품을 받고 있어요. 3~10분 내러티브 단편에 생성형 AI 영상이 들어가면 되고 Runway 도구를 꼭 쓸 필요는 없어요. 참가비 무료이고 대상은 $50,000에 크레딧 100만 개, 수상작은 2027년 뉴욕·도쿄에서 상영됩니다.",
-   "conditions": "공모명 Runway AI Film Festival 2027(AIF 2027) / 주최 Runway / 접수 2026.11.18~2027.4.5 12:00 ET / 자격 만 18세 이상 개인·팀(쿠바·이란·북한·러시아·시리아 등 제한 국가 거주자 제외) / 작품 3~10분 완결 내러티브 단편, 생성형 AI 영상 포함(전체·일부 가능), Runway 도구 필수 아님 / 제출 유튜브·비메오 링크 또는 Runway 업로드, AI 활용 설명 200단어 이내 / 참가비 무료 / 시상 10편, 총 $100,000+크레딧 270만 / 발표 2027.4.30 예정, 상영 뉴욕 6.10·도쿄 7.2",
-   "restriction": "만 18세 이상 (일부 국가 제외)",
-   "restriction_type": "age",
-   "url": "https://runwayml.com/ai-festival",
-   "image": "./images/contest-runway-aif-2027.png",
-   "verified_at": "2026-12-05"
-  },
-  {
    "id": "aimmovie-ai-film-awards-2027",
    "brand": "스튜디오에임(AIMMOVIE)",
    "channel": "공식 공모전 사이트 접수",
@@ -416,25 +359,6 @@
    "restriction": "만 18세 이상 AI 크리에이터 (국내외)",
    "restriction_type": "target",
    "url": "https://awards.aimmovie.com/guide",
-   "image": null,
-   "verified_at": "2026-12-17"
-  },
-  {
-   "id": "dobogo-ai-series-awards-2027",
-   "brand": "Dobogó(Fanaai)",
-   "channel": "디렉터 스튜디오 접수",
-   "title": "총상금 $30,000 · AI 웹드라마 어워즈",
-   "event_name": "Dobogó AI Series Awards 2027",
-   "prize_note": "대상 1팀 $15,000 · 최우수 1팀 $6,000 · 우수 1팀 $3,000 · 특별상 3팀 각 $2,000 (총 6팀 $30,000)",
-   "field": "video",
-   "global": true,
-   "deadline": "2026-12-30",
-   "start": "2026-12-16",
-   "summary": "AI 웹드라마 플랫폼 도보고(Dobogó)가 여는 AI 시리즈 공모전이에요. AI로 만든 가로형 시리즈의 파일럿 1화와 시놉시스를 내면 예선·본선·결선을 거쳐 6팀에 총 3만 달러를 줘요. 이미 공개한 작품도 낼 수 있어요.",
-   "conditions": "공모명 Dobogó AI Series Awards 2027 / 주최 Fanaai, Inc.(Dobogó) / 접수 2026.12.16.~12.30. 23:59 / 예선 2027.1.4~18, 본선 1.25~2.9, 결선 2.16~3.1, 시상 3.5 / 자격 만 19세 이상 개인·팀·제작사(국적 제한 없음) / 출품 AI로 만든 시리즈 — 파일럿 1화+본편 시놉시스, 가로 16:9 또는 21:9·1920px 이상, 회차 길이 제한 없음, 9개 장르 중 하나 / 이미 공개·수상한 작품 가능, 편수 제한 없음 / 심사 예선 좋아요 70%+내부 30%, 본선·결선 좋아요·SNS 반응·내부 심사 / 시상 대상 $15,000·최우수 $6,000·우수 $3,000·특별상 3팀 각 $2,000 / 참가비 없음",
-   "restriction": "만 19세 이상 개인·팀·제작사 (국적 제한 없음)",
-   "restriction_type": "target",
-   "url": "https://studio.dobogo.app/awards/",
    "image": null,
    "verified_at": "2026-12-17"
   },

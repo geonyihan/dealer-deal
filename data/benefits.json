@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-30T07:00:00+09:00",
- "updated_label": "2026-12-30",
- "note": "2026-12-30 기준 AI 무료 크레딧·API 무료 이용권·무료 라이선스 위주로 정리했습니다(일반 정부 복지·적금·세금은 넣지 않음). 만료 0건, 신규 1건(Sakana Code 런치 크레딧 $10 — 선착순 5,000계정 ~1/31).",
+ "updated": "2026-12-31T00:05:00+09:00",
+ "updated_label": "2026-12-31",
+ "note": "2026-12-31 기준 AI 무료 크레딧·API 무료 이용권·무료 라이선스 위주로 정리했습니다(일반 정부 복지·적금·세금은 넣지 않음). 만료 0건, 신규 1건(Sakana Code 런치 크레딧 $10 — 선착순 5,000계정 ~1/31). 저녁 점검: 공식 페이지에서 확인한 신규 2건 — Hyperset 100 호스팅 크레딧+무료 이용(~1/3 UTC, macOS)·Databricks 최대 $400 4주 체험 크레딧+영구 무료 에디션(상시).",
  "benefits": [
   {
    "id": "benefit-vaaya-free-llm",
@@ -2305,6 +2305,40 @@
    "restriction_type": "signup",
    "url": "https://sakana.ai/code/",
    "image": "./images/benefit-sakana-code-launch-credit.png",
+   "verified_at": "2026-12-30"
+  },
+  {
+   "id": "hyperset-december-build-pass",
+   "brand": "Hyperset",
+   "channel": "hypersetai.com/december · macOS 앱",
+   "title": "100 호스팅 크레딧 + 무료 이용 · Hyperset (1/3까지)",
+   "benefit_category": "ai",
+   "deadline": "2027-01-04",
+   "start": "2026-12-22",
+   "credit": true,
+   "summary": "Hyperset가 2027년 1월 3일 23:59 UTC(한국시간 1월 4일 08:59)까지 무료로 열려 있어요. 가입하면 호스팅 추론 크레딧 100개를 계정당 한 번 받고, 카드 등록 없이 써 볼 수 있어요. 지금은 macOS 앱만 지원해요.",
+   "conditions": "혜택 Hyperset December Build Pass — 무료 이용 + 호스팅 추론 크레딧 100개(계정당 1회) / 제공 Hyperset / 기간 2026.12.22.~2027.1.3. 23:59 UTC(한국시간 2027.1.4. 08:59) / 대상 신규·기존 Hyperset 계정 모두 / 방법 Hyperset 앱(macOS)에서 로그인 후 본인 소유 워크스페이스 첫 사용 시 크레딧 자동 지급 / 조건 카드 불필요, 자동 유료 전환 없음, BYOK(본인 모델 키) 사용 가능 / 주의 Windows·Linux는 2027.1.12. 출시 예정이라 이번 행사 기간에는 macOS만 사용 가능, 미사용 프로모션 크레딧은 종료 시 소멸",
+   "restriction": "누구나 (Hyperset 계정, macOS만)",
+   "restriction_type": null,
+   "url": "https://hypersetai.com/december",
+   "image": null,
+   "verified_at": "2026-12-30"
+  },
+  {
+   "id": "databricks-free-trial-400",
+   "brand": "Databricks",
+   "channel": "databricks.com/try-databricks",
+   "title": "최대 $400 4주 체험 크레딧 + 영구 무료 에디션",
+   "benefit_category": "ai",
+   "deadline": "상시",
+   "start": null,
+   "credit": true,
+   "summary": "Databricks가 4주 무료 체험판에 최대 $400 사용 크레딧을 주고, 기간 제한 없는 Free Edition도 무료로 열어요. 체험판은 카드 없이 시작할 수 있고, Free Edition은 개인 학습용으로 서버리스 워크스페이스 1개를 줘요.",
+   "conditions": "혜택 Databricks Trial 최대 $400 무료 사용(4주) + Databricks Free Edition(기간 제한 없음) / 제공 Databricks / 대상 누구나 / 방법 databricks.com/try-databricks에서 가입, 체험판은 법인 이메일 권장·카드 불필요 / 조건 체험판은 상업적 평가용 4주, Free Edition은 개인 학습·비상업용(서버리스 워크스페이스 1개, GPU·클래식 컴퓨트 제한, Databricks가 데이터 학습에 활용할 권리 보유) / 주의 자체 AWS·Azure·GCP 계정을 연결하면 해당 클라우드 비용은 별도 발생",
+   "restriction": "누구나 (체험판 카드 불필요)",
+   "restriction_type": null,
+   "url": "https://www.databricks.com/try-databricks",
+   "image": null,
    "verified_at": "2026-12-30"
   }
  ]
