@@ -1,7 +1,7 @@
 {
- "updated": "2027-01-02T01:00:00+09:00",
+ "updated": "2027-01-02T07:00:00+09:00",
  "updated_label": "2027-01-02",
- "note": "2027-01-02 기준 AI 무료 크레딧·API 무료 이용권·무료 라이선스 위주로 정리했습니다(일반 정부 복지·적금·세금은 넣지 않음). 1/2 새벽 점검·발굴: Hyperset 마감을 공식 페이지 기준 1/3 UTC→1/9 23:59 UTC(한국 1/10 08:59)로 정정, Google Vids를 1/31까지 AI 영상 25개 무료 생성(한시)으로 갱신. 신규 9건 — Weir(월 2,000크레딧)·WhoisFreaks(500 API 크레딧)·Muart(10크레딧, 약 $0.10)·System Duo(계정 없는 무료 API 키, 연구·평가용)·Gladia(€50, 1년)·Anchor Browser 해커톤 등록 $100·Anam(월 30분 아바타 API)·Beyond Presence(월 50분 아바타 영상)·Simli(월 50분).",
+ "note": "2027-01-02 기준 AI 무료 크레딧·API 무료 이용권·무료 라이선스 위주로 정리했습니다(일반 정부 복지·적금·세금은 넣지 않음). 1/2 새벽 점검·발굴: Hyperset 마감을 공식 페이지 기준 1/3 UTC→1/9 23:59 UTC(한국 1/10 08:59)로 정정, Google Vids를 1/31까지 AI 영상 25개 무료 생성(한시)으로 갱신. 신규 9건 — Weir(월 2,000크레딧)·WhoisFreaks(500 API 크레딧)·Muart(10크레딧, 약 $0.10)·System Duo(계정 없는 무료 API 키, 연구·평가용)·Gladia(€50, 1년)·Anchor Browser 해커톤 등록 $100·Anam(월 30분 아바타 API)·Beyond Presence(월 50분 아바타 영상)·Simli(월 50분). 1/2 07시 점검: Sybil 무료 API(한국시간 1/2 02:00 종료) 만료 정리. 신규 없음.",
  "benefits": [
   {
    "id": "benefit-vaaya-free-llm",
@@ -1765,23 +1765,6 @@
    "url": "https://build.nvidia.com/models",
    "image": "./images/benefit-nvidia-build-free-api.png",
    "verified_at": "2026-12-26"
-  },
-  {
-   "id": "sybil-free-api-preview",
-   "brand": "Sybil",
-   "channel": "sybil.com · OpenAI 호환 API",
-   "title": "오픈모델 전체 무료 사용 · Sybil API (~1/1 PT)",
-   "benefit_category": "ai",
-   "deadline": "2027-01-02",
-   "start": "2026-12-01",
-   "credit": true,
-   "summary": "Sybil이 2027년 1월 1일 태평양시간 09:00(한국시간 1월 2일 02:00)까지 모든 모델의 채팅과 API 사용을 무료로 열어요. 별도 플랜이나 크레딧 없이 API 키만 만들면 Qwen3·GLM 5.3 Flash·DeepSeek V4.1 Flash·MiniMax M3.1 Flash 등 오픈모델을 OpenAI 호환 API로 부를 수 있어요.",
-   "conditions": "서비스 Sybil (채팅·API) / 제공 Sybil / 무료 범위 모든 모델(오픈모델), 채팅과 API 모두, 크레딧·유료 플랜 없이 사용 / 조건 이메일 가입 + API 키 발급, 카드 불필요 / API https://api.hub.sybil.com/v1 (Authorization: Bearer YOUR_API_KEY), 모델 예시 Qwen/Qwen3-8B·zai-org/GLM-5.3-Flash·deepseek-ai/DeepSeek-V4.1-Flash-1214·MiniMaxAI/MiniMax-M3.1-Flash / 무료 종료 2027.1.1. 09:00 PT = 한국시간 2027.1.2. 02:00, 이후 유료 플랜(월 $20~$200) 또는 크레딧($10부터) / 주의 무료 기간 요청은 저장될 수 있음",
-   "restriction": "누구나 (이메일 가입, 카드 불필요)",
-   "restriction_type": null,
-   "url": "https://sybil.com/pricing",
-   "image": "./images/benefit-sybil-free-api-preview.png",
-   "verified_at": "2026-12-27"
   },
   {
    "id": "workbuddy-hy41-flash-free",
